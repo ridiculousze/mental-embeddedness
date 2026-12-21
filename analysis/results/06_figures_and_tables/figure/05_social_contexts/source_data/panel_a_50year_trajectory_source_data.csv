@@ -1,0 +1,280 @@
+macro_region,period_start,period_mid,series,period_value,n_chapters,n_works
+"Britain
+(English)",1500,1525,"Urbanization
+(log10)",0.32221929473391925,1063,43
+"Britain
+(English)",1550,1575,"Urbanization
+(log10)",0.3222192947339192,4331,160
+"Britain
+(English)",1600,1625,"Urbanization
+(log10)",0.3222192947339193,3401,197
+"Britain
+(English)",1650,1675,"Urbanization
+(log10)",0.3222192947339193,8853,517
+"Britain
+(English)",1700,1725,"Urbanization
+(log10)",0.9182887753963026,1322,48
+"Britain
+(English)",1750,1775,"Urbanization
+(log10)",1.4084458928976689,1982,39
+"Britain
+(English)",1800,1825,"Urbanization
+(log10)",1.5950495990523479,2613,94
+"Britain
+(English)",1850,1875,"Urbanization
+(log10)",1.7424917242019207,6357,213
+"Britain
+(English)",1900,1925,"Urbanization
+(log10)",1.8207887124502395,4224,179
+"Britain
+(English)",1500,1525,"GDP per capita
+(log10)",3.2475042442895683,1063,43
+"Britain
+(English)",1550,1575,"GDP per capita
+(log10)",3.2161149307183368,4331,160
+"Britain
+(English)",1600,1625,"GDP per capita
+(log10)",3.2203182601778493,3401,197
+"Britain
+(English)",1650,1675,"GDP per capita
+(log10)",3.3129652367550086,8853,517
+"Britain
+(English)",1700,1725,"GDP per capita
+(log10)",3.4077026050976533,1322,48
+"Britain
+(English)",1750,1775,"GDP per capita
+(log10)",3.469224487047871,1982,39
+"Britain
+(English)",1800,1825,"GDP per capita
+(log10)",3.574645375309818,2613,94
+"Britain
+(English)",1850,1875,"GDP per capita
+(log10)",3.784664583469678,6357,213
+"Britain
+(English)",1900,1925,"GDP per capita
+(log10)",3.8916422531083206,4224,179
+"Britain
+(English)",1500,1525,"Mental
+embeddedness",1.5907808090310442,1063,43
+"Britain
+(English)",1550,1575,"Mental
+embeddedness",1.7995843915954746,4331,160
+"Britain
+(English)",1600,1625,"Mental
+embeddedness",1.962364010585122,3401,197
+"Britain
+(English)",1650,1675,"Mental
+embeddedness",1.9340336609059077,8853,517
+"Britain
+(English)",1700,1725,"Mental
+embeddedness",2.0113464447806355,1322,48
+"Britain
+(English)",1750,1775,"Mental
+embeddedness",1.984359233097881,1982,39
+"Britain
+(English)",1800,1825,"Mental
+embeddedness",2.251435132032147,2613,94
+"Britain
+(English)",1850,1875,"Mental
+embeddedness",2.2480729904042787,6357,213
+"Britain
+(English)",1900,1925,"Mental
+embeddedness",2.2890625,4224,179
+"United States
+(English)",1750,1775,"Urbanization
+(log10)",0.7746937162429334,57,2
+"United States
+(English)",1800,1825,"Urbanization
+(log10)",1.0055206394351712,445,19
+"United States
+(English)",1850,1875,"Urbanization
+(log10)",1.4817381358142916,3053,123
+"United States
+(English)",1900,1925,"Urbanization
+(log10)",1.6707260298899584,4885,229
+"United States
+(English)",1750,1775,"GDP per capita
+(log10)",3.404496855255201,57,2
+"United States
+(English)",1800,1825,"GDP per capita
+(log10)",3.501448601379009,445,19
+"United States
+(English)",1850,1875,"GDP per capita
+(log10)",3.7839345644216573,3053,123
+"United States
+(English)",1900,1925,"GDP per capita
+(log10)",3.9864631716396026,4885,229
+"United States
+(English)",1750,1775,"Mental
+embeddedness",2.280701754385965,57,2
+"United States
+(English)",1800,1825,"Mental
+embeddedness",2.3887640449438203,445,19
+"United States
+(English)",1850,1875,"Mental
+embeddedness",2.227644939403865,3053,123
+"United States
+(English)",1900,1925,"Mental
+embeddedness",2.257523029682702,4885,229
+"France
+(French)",1500,1525,"Urbanization
+(log10)",0.8288423001407228,5659,78
+"France
+(French)",1550,1575,"Urbanization
+(log10)",0.8328237962774759,2607,70
+"France
+(French)",1600,1625,"Urbanization
+(log10)",0.8382686074593523,2752,94
+"France
+(French)",1650,1675,"Urbanization
+(log10)",0.8426238217719628,2399,108
+"France
+(French)",1700,1725,"Urbanization
+(log10)",1.076150721265382,429,37
+"France
+(French)",1750,1775,"Urbanization
+(log10)",1.3458308778245618,3267,186
+"France
+(French)",1800,1825,"Urbanization
+(log10)",1.5020023802398685,1193,83
+"France
+(French)",1850,1875,"Urbanization
+(log10)",1.6103088131407013,4203,156
+"France
+(French)",1900,1925,"Urbanization
+(log10)",1.6842425832150187,3275,196
+"France
+(French)",1500,1525,"GDP per capita
+(log10)",3.1592030376808844,5659,78
+"France
+(French)",1550,1575,"GDP per capita
+(log10)",3.1201682485463764,2607,70
+"France
+(French)",1600,1625,"GDP per capita
+(log10)",3.202067040411595,2752,94
+"France
+(French)",1650,1675,"GDP per capita
+(log10)",3.2484857914821803,2399,108
+"France
+(French)",1700,1725,"GDP per capita
+(log10)",3.2581892332180113,429,37
+"France
+(French)",1750,1775,"GDP per capita
+(log10)",3.2629345655827113,3267,186
+"France
+(French)",1800,1825,"GDP per capita
+(log10)",3.308423505501024,1193,83
+"France
+(French)",1850,1875,"GDP per capita
+(log10)",3.5234156328565946,4203,156
+"France
+(French)",1900,1925,"GDP per capita
+(log10)",3.7252697848442935,3275,196
+"France
+(French)",1500,1525,"Mental
+embeddedness",1.600812864463686,5659,78
+"France
+(French)",1550,1575,"Mental
+embeddedness",1.805523590333717,2607,70
+"France
+(French)",1600,1625,"Mental
+embeddedness",1.9044331395348837,2752,94
+"France
+(French)",1650,1675,"Mental
+embeddedness",2.004168403501459,2399,108
+"France
+(French)",1700,1725,"Mental
+embeddedness",2.0606060606060606,429,37
+"France
+(French)",1750,1775,"Mental
+embeddedness",2.061218243036425,3267,186
+"France
+(French)",1800,1825,"Mental
+embeddedness",2.165129924559933,1193,83
+"France
+(French)",1850,1875,"Mental
+embeddedness",2.205805377111587,4203,156
+"France
+(French)",1900,1925,"Mental
+embeddedness",2.118473282442748,3275,196
+"China
+(Chinese)",1500,1525,"Urbanization
+(log10)",0.8207155642364622,158,7
+"China
+(Chinese)",1550,1575,"Urbanization
+(log10)",0.8373456139647357,1309,23
+"China
+(Chinese)",1600,1625,"Urbanization
+(log10)",0.8331632892158587,4671,85
+"China
+(Chinese)",1650,1675,"Urbanization
+(log10)",0.8025057191557821,1315,62
+"China
+(Chinese)",1700,1725,"Urbanization
+(log10)",0.7780687258993071,1860,46
+"China
+(Chinese)",1750,1775,"Urbanization
+(log10)",0.7781030711629671,4316,43
+"China
+(Chinese)",1800,1825,"Urbanization
+(log10)",0.7798745227778476,2999,66
+"China
+(Chinese)",1850,1875,"Urbanization
+(log10)",0.804538372911651,3897,57
+"China
+(Chinese)",1900,1925,"Urbanization
+(log10)",0.8412200520976392,6318,150
+"China
+(Chinese)",1500,1525,"GDP per capita
+(log10)",3.070886355363547,158,7
+"China
+(Chinese)",1550,1575,"GDP per capita
+(log10)",3.0876386134042604,1309,23
+"China
+(Chinese)",1600,1625,"GDP per capita
+(log10)",3.101695506383534,4671,85
+"China
+(Chinese)",1650,1675,"GDP per capita
+(log10)",3.1182332777972124,1315,62
+"China
+(Chinese)",1700,1725,"GDP per capita
+(log10)",3.1164938018745776,1860,46
+"China
+(Chinese)",1750,1775,"GDP per capita
+(log10)",2.989083834665101,4316,43
+"China
+(Chinese)",1800,1825,"GDP per capita
+(log10)",2.9475217629049095,2999,66
+"China
+(Chinese)",1850,1875,"GDP per capita
+(log10)",2.97402868792148,3897,57
+"China
+(Chinese)",1900,1925,"GDP per capita
+(log10)",2.9830157281707033,6318,150
+"China
+(Chinese)",1500,1525,"Mental
+embeddedness",2.1392405063291138,158,7
+"China
+(Chinese)",1550,1575,"Mental
+embeddedness",1.9793735676088617,1309,23
+"China
+(Chinese)",1600,1625,"Mental
+embeddedness",1.9154356668807535,4671,85
+"China
+(Chinese)",1650,1675,"Mental
+embeddedness",2.117110266159696,1315,62
+"China
+(Chinese)",1700,1725,"Mental
+embeddedness",1.9532258064516128,1860,46
+"China
+(Chinese)",1750,1775,"Mental
+embeddedness",1.7486098239110288,4316,43
+"China
+(Chinese)",1800,1825,"Mental
+embeddedness",2,2999,66
+"China
+(Chinese)",1850,1875,"Mental
+embeddedness",1.987169617654606,3897,57
+"China
+(Chinese)",1900,1925,"Mental
+embeddedness",2.068534346312124,6318,150

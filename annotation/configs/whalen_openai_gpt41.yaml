@@ -1,0 +1,30 @@
+extends: annotation/configs/base.yaml
+
+model:
+  provider: openai
+  name: gpt-4.1-2025-04-14
+  api_key_env: OPENAI_API_KEY
+  base_url: null
+  temperature: 0
+  timeout: 180
+  sdk_max_retries: 0
+  max_workers: 10
+
+dataset:
+  name: whalen_2012
+  input_csv: data/whalen_benchmark.csv
+  text_column: english_text
+  stimulus_language: English
+
+outputs:
+  output_dir: data/processed/whalen
+  final_dir: data/final/whalen
+  checkpoint_dir: data/interim/whalen/checkpoints
+
+prompts:
+  tom: annotation/prompts/tom_prompt_en_v1.txt
+  tom_version: tom_prompt_en_v1
+
+whalen:
+  num_runs: 3
+  max_retries: 3

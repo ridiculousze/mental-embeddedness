@@ -1,0 +1,10 @@
+language,condition,validation_type,chunk_size,chunk_unit,prompt_structure,n_matched_chapters,spearman_rho,exact_agreement,within_one_level_agreement,mean_level_change
+chinese,chunk1000_prompt1,chunk_size,1000,character,all_instances,999,0.5318420066789743,0.6596596596596597,0.97997997997998,-0.11311311311311296
+chinese,chunk250_prompt1,chunk_size,250,character,all_instances,999,0.5745361367249131,0.6616616616616616,0.98998998998999,0.16116116116116147
+chinese,chunk500_prompt2_deepest,prompt_structure,500,character,deepest_only,999,0.4894591941960997,0.2912912912912913,0.8398398398398398,0.8458458458458455
+english,chunk1000_prompt1,chunk_size,1000,word,all_instances,1000,0.5270358900152131,0.613,0.973,-0.1380000000000001
+english,chunk250_prompt1,chunk_size,250,word,all_instances,1000,0.5313251636332456,0.611,0.972,0.125
+english,chunk500_prompt2_deepest,prompt_structure,500,word,deepest_only,1000,0.45402794986661327,0.267,0.786,0.9229999999999998
+french,chunk1000_prompt1,chunk_size,1000,word,all_instances,1000,0.4968820906027595,0.561,0.954,-0.10300000000000013
+french,chunk250_prompt1,chunk_size,250,word,all_instances,1000,0.5227499066349448,0.549,0.959,0.2350000000000001
+french,chunk500_prompt2_deepest,prompt_structure,500,word,deepest_only,1000,0.48849064578499946,0.272,0.805,0.8759999999999997

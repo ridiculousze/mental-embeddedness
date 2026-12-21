@@ -1,0 +1,6 @@
+Estimator,Model,Predictor,Beta,SE,95% CI,t,P
+GLS with AR(1),GDP per capita,GDP per capita,+0.279,0.033,0.214 to 0.343,8.45,<0.001
+GLS with AR(1),Urbanization,Urbanization,+0.252,0.030,0.193 to 0.312,8.30,<0.001
+GLS with AR(1),GDP + urbanization,Year,+0.105,0.031,0.045 to 0.165,3.45,<0.001
+GLS with AR(1),GDP + urbanization,GDP per capita,+0.170,0.051,0.070 to 0.271,3.32,0.002
+GLS with AR(1),GDP + urbanization,Urbanization,+0.128,0.048,0.034 to 0.223,2.66,0.008

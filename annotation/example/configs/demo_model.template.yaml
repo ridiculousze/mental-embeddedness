@@ -1,0 +1,18 @@
+# Template only. Replace the model identifier with the documented release
+# condition before enabling a live runner. Never place an API key in this file.
+model:
+  provider: openai
+  name: REPLACE_WITH_COMPATIBLE_MODEL_ID
+  api_key_env: OPENAI_API_KEY
+  temperature: 0
+
+prompt:
+  path: annotation/example/prompts/tom_prompt_entext_en_v1.txt
+  version: tom_prompt_entext_en_v1
+
+input:
+  path: annotation/example/inputs/demo_vignettes.jsonl
+
+output:
+  schema: annotation/example/schemas/annotation_output.schema.json
+  save_raw_response: false

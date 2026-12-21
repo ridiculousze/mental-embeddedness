@@ -1,0 +1,13 @@
+language,condition,validation_type,chunk_size,chunk_unit,prompt_structure,n_chapters,n_works,min_year,max_year,mean_chapter_max,sd_chapter_max
+chinese,baseline_chunk500_prompt1,baseline,500,character,all_instances,999,368,300,1950,1.8348348348348342,0.6637989196731658
+chinese,chunk1000_prompt1,chunk_size,1000,character,all_instances,999,368,300,1950,1.721721721721722,0.6584114594526099
+chinese,chunk250_prompt1,chunk_size,250,character,all_instances,999,368,300,1950,1.9959959959959956,0.660952115801699
+chinese,chunk500_prompt2_deepest,prompt_structure,500,character,deepest_only,999,368,300,1950,2.682682682682683,0.826908680776238
+english,baseline_chunk500_prompt1,baseline,500,word,all_instances,1000,636,1481,1934,2.065999999999998,0.6972303278903782
+english,chunk1000_prompt1,chunk_size,1000,word,all_instances,1000,636,1481,1934,1.928000000000002,0.6732527528865082
+english,chunk250_prompt1,chunk_size,250,word,all_instances,1000,636,1481,1934,2.190999999999998,0.7092404543044708
+english,chunk500_prompt2_deepest,prompt_structure,500,word,deepest_only,1000,636,1481,1934,2.997,0.8841791519668178
+french,baseline_chunk500_prompt1,baseline,500,word,all_instances,1000,514,1500,1949,1.9589999999999999,0.7575571878695998
+french,chunk1000_prompt1,chunk_size,1000,word,all_instances,1000,514,1500,1949,1.8540000000000005,0.7702449462848029
+french,chunk250_prompt1,chunk_size,250,word,all_instances,1000,514,1500,1949,2.1949999999999994,0.782040015975261
+french,chunk500_prompt2_deepest,prompt_structure,500,word,deepest_only,1000,514,1500,1949,2.8360000000000007,0.8876327460678153

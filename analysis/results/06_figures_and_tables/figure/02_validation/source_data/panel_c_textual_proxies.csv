@@ -1,0 +1,43 @@
+language,metric_key,estimate,p_value,n,method,metric,label,language_position,metric_position
+Chinese,mental_action,0.16323416191377862,2.0994278350820965e-7,1000,Word frequency,Mental-to-action ratio,0.16,1,4.35
+Chinese,mental_description,0.4512619266536875,2.5147351137896325e-51,1000,Word frequency,Mental-to-description ratio,0.45,1,5.35
+Chinese,mental,0.3818895546376388,4.5288690286191694e-36,1000,Word frequency,Mental,0.38,1,1
+Chinese,physical_action,0.3642337510385284,9.840889742621396e-33,1000,Word frequency,"Physical
+action",0.36,1,2
+Chinese,physical_description,0.22886605386223713,2.375222600561995e-13,1000,Word frequency,"Physical
+description",0.23,1,3
+English,mental_action,0.268100771973339,6.35994206788801e-18,1000,Word frequency,Mental-to-action ratio,0.27,3,4.35
+English,mental_description,0.23770944927329488,2.594955933680195e-14,1000,Word frequency,Mental-to-description ratio,0.24,3,5.35
+English,mental,0.3741755692266184,1.3785926819020535e-34,1000,Word frequency,Mental,0.37,3,1
+English,physical_action,0.05500379650410155,0.08212037234981481,1000,Word frequency,"Physical
+action",0.06,3,2
+English,physical_description,0.15201779866008702,1.370098859256544e-6,1000,Word frequency,"Physical
+description",0.15,3,3
+French,mental_action,0.17126941966812284,5.0496100138509385e-8,1000,Word frequency,Mental-to-action ratio,0.17,2,4.35
+French,mental_description,0.19674548974020953,3.4898391928099177e-10,1000,Word frequency,Mental-to-description ratio,0.20,2,5.35
+French,mental,0.33631066118550296,7.251855287623334e-28,1000,Word frequency,Mental,0.34,2,1
+French,physical_action,0.11010101038259638,4.86731853228488e-4,1000,Word frequency,"Physical
+action",0.11,2,2
+French,physical_description,0.10489561246955542,8.933933602584008e-4,1000,Word frequency,"Physical
+description",0.10,2,3
+Chinese,mental_action,-0.05176774531661896,0.10182086658355662,1000,Semantic similarity,Mental-to-action ratio,-0.05,1,4.35
+Chinese,mental_description,0.18621523845714105,2.9700011334438512e-9,1000,Semantic similarity,Mental-to-description ratio,0.19,1,5.35
+Chinese,mental,0.16524299918580504,1.479660775302271e-7,1000,Semantic similarity,Mental,0.17,1,1
+Chinese,physical_description,0.02392092332954924,0.4498842390761305,1000,Semantic similarity,"Physical
+description",0.02,1,3
+Chinese,physical_action,0.1979404174783821,2.7161172944480284e-10,1000,Semantic similarity,"Physical
+action",0.20,1,2
+English,mental_action,0.27716314681016685,4.2904714858500238e-19,1000,Semantic similarity,Mental-to-action ratio,0.28,3,4.35
+English,mental_description,0.11336263737539548,3.282224819662974e-4,1000,Semantic similarity,Mental-to-description ratio,0.11,3,5.35
+English,mental,0.2760484494018282,6.010670819411712e-19,1000,Semantic similarity,Mental,0.28,3,1
+English,physical_description,0.18612213146832304,3.025138797717889e-9,1000,Semantic similarity,"Physical
+description",0.19,3,3
+English,physical_action,0.09648585538711174,0.00225463516669192,1000,Semantic similarity,"Physical
+action",0.10,3,2
+French,mental_action,0.15823394718788536,4.923899993205514e-7,1000,Semantic similarity,Mental-to-action ratio,0.16,2,4.35
+French,mental_description,0.14050486997527903,8.206008517346028e-6,1000,Semantic similarity,Mental-to-description ratio,0.14,2,5.35
+French,mental,0.08833462854467201,0.00518421986351134,1000,Semantic similarity,Mental,0.09,2,1
+French,physical_description,-0.01146935083584821,0.7171644660711367,1000,Semantic similarity,"Physical
+description",-0.01,2,3
+French,physical_action,0.00514805446821608,0.8708387083595679,1000,Semantic similarity,"Physical
+action",0.01,2,2

@@ -1,0 +1,31 @@
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: scale(tom_level_chapter_max) ~ scale(year) + scale(text_length) +  
+    (1 | work_id)
+   Data: data
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+   2578.1    2602.6   -1284.1    2568.1       995 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-2.6561 -0.7578  0.0035  0.4489  4.3357 
+
+Random effects:
+ Groups   Name        Variance Std.Dev.
+ work_id  (Intercept) 0.08447  0.2906  
+ Residual             0.68791  0.8294  
+Number of obs: 1000, groups:  work_id, 514
+
+Fixed effects:
+                     Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)         -0.007976   0.030636 391.832289  -0.260    0.795    
+scale(year)          0.154531   0.031334 363.695295   4.932 1.24e-06 ***
+scale(text_length)   0.413647   0.028272 989.211035  14.631  < 2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) scl(y)
+scale(year) -0.074       
+scl(txt_ln) -0.019 -0.144

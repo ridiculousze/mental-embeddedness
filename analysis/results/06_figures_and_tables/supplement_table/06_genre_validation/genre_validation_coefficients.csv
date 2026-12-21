@@ -1,0 +1,10 @@
+language,term,estimate,std_error,df,t_value,p_value,n_works,n_chapters,formula,genre_reference,p_value_fdr
+English,(Intercept),1.9774663547204023,0.01910341166817873,384.23050460577366,103.51378010736909,9.845842667301795e-283,553,13592,embeddedness_max ~ genre + length_z + (1 | work_id),Action/event-driven,NA
+English,genreSocial/psychological,0.19549923742609648,0.0246537500499752,410.1842454056822,7.929797172024672,2.102831281257539e-14,553,13592,embeddedness_max ~ genre + length_z + (1 | work_id),Action/event-driven,6.308493843772618e-14
+English,length_z,0.20957810472854163,0.00595392125134337,8979.976271731135,35.20001287911806,2.199770181074061e-254,553,13592,embeddedness_max ~ genre + length_z + (1 | work_id),Action/event-driven,NA
+French,(Intercept),1.8835548257154604,0.02105537729528131,279.4516304362906,89.45718707864621,1.0790885448789086e-207,342,11396,embeddedness_max ~ genre + length_z + (1 | work_id),Action/event-driven,NA
+French,genreSocial/psychological,0.20711409227526095,0.02947204947158225,323.9696972340927,7.027475048010013,1.247783670779094e-11,342,11396,embeddedness_max ~ genre + length_z + (1 | work_id),Action/event-driven,1.8716755061686408e-11
+French,length_z,0.22957106551954096,0.00663978185578002,10569.425552539416,34.57509154757788,2.880502271690955e-248,342,11396,embeddedness_max ~ genre + length_z + (1 | work_id),Action/event-driven,NA
+Chinese,(Intercept),1.7532345039082735,0.03459700285519823,79.38633720109002,50.675907136992024,3.171756929469503e-62,97,7588,embeddedness_max ~ genre + length_z + (1 | work_id),Action/event-driven,NA
+Chinese,genreSocial/psychological,0.1993643856107224,0.04626179118394361,95.9563507087874,4.3094826315310755,3.9604880859896e-5,97,7588,embeddedness_max ~ genre + length_z + (1 | work_id),Action/event-driven,3.9604880859896e-5
+Chinese,length_z,0.22973578625991148,0.01240445397261313,645.0809177364097,18.520427160044925,9.93291314700432e-62,97,7588,embeddedness_max ~ genre + length_z + (1 | work_id),Action/event-driven,NA

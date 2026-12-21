@@ -1,0 +1,1261 @@
+language,model_label,item_no,run_num,predicted_tom_level,ground_truth_level
+Chinese,DeepSeek-V4-Pro,no.01,1,0,0
+Chinese,DeepSeek-V4-Pro,no.01,2,1,0
+Chinese,DeepSeek-V4-Pro,no.01,3,0,0
+Chinese,DeepSeek-V4-Pro,no.02,1,1,0
+Chinese,DeepSeek-V4-Pro,no.02,2,1,0
+Chinese,DeepSeek-V4-Pro,no.02,3,0,0
+Chinese,DeepSeek-V4-Pro,no.03,1,0,0
+Chinese,DeepSeek-V4-Pro,no.03,2,0,0
+Chinese,DeepSeek-V4-Pro,no.03,3,0,0
+Chinese,DeepSeek-V4-Pro,no.04,1,0,0
+Chinese,DeepSeek-V4-Pro,no.04,2,0,0
+Chinese,DeepSeek-V4-Pro,no.04,3,0,0
+Chinese,DeepSeek-V4-Pro,no.05,1,0,0
+Chinese,DeepSeek-V4-Pro,no.05,2,0,0
+Chinese,DeepSeek-V4-Pro,no.05,3,0,0
+Chinese,DeepSeek-V4-Pro,no.06,1,1,0
+Chinese,DeepSeek-V4-Pro,no.06,2,1,0
+Chinese,DeepSeek-V4-Pro,no.06,3,1,0
+Chinese,DeepSeek-V4-Pro,no.07,1,0,0
+Chinese,DeepSeek-V4-Pro,no.07,2,0,0
+Chinese,DeepSeek-V4-Pro,no.07,3,0,0
+Chinese,DeepSeek-V4-Pro,no.08,1,1,1
+Chinese,DeepSeek-V4-Pro,no.08,2,1,1
+Chinese,DeepSeek-V4-Pro,no.08,3,1,1
+Chinese,DeepSeek-V4-Pro,no.09,1,2,1
+Chinese,DeepSeek-V4-Pro,no.09,2,2,1
+Chinese,DeepSeek-V4-Pro,no.09,3,2,1
+Chinese,DeepSeek-V4-Pro,no.10,1,1,1
+Chinese,DeepSeek-V4-Pro,no.10,2,1,1
+Chinese,DeepSeek-V4-Pro,no.10,3,1,1
+Chinese,DeepSeek-V4-Pro,no.11,1,1,1
+Chinese,DeepSeek-V4-Pro,no.11,2,1,1
+Chinese,DeepSeek-V4-Pro,no.11,3,1,1
+Chinese,DeepSeek-V4-Pro,no.12,1,1,1
+Chinese,DeepSeek-V4-Pro,no.12,2,1,1
+Chinese,DeepSeek-V4-Pro,no.12,3,1,1
+Chinese,DeepSeek-V4-Pro,no.13,1,1,1
+Chinese,DeepSeek-V4-Pro,no.13,2,1,1
+Chinese,DeepSeek-V4-Pro,no.13,3,1,1
+Chinese,DeepSeek-V4-Pro,no.14,1,1,1
+Chinese,DeepSeek-V4-Pro,no.14,2,1,1
+Chinese,DeepSeek-V4-Pro,no.14,3,1,1
+Chinese,DeepSeek-V4-Pro,no.15,1,2,2
+Chinese,DeepSeek-V4-Pro,no.15,2,2,2
+Chinese,DeepSeek-V4-Pro,no.15,3,2,2
+Chinese,DeepSeek-V4-Pro,no.16,1,2,2
+Chinese,DeepSeek-V4-Pro,no.16,2,2,2
+Chinese,DeepSeek-V4-Pro,no.16,3,2,2
+Chinese,DeepSeek-V4-Pro,no.17,1,1,2
+Chinese,DeepSeek-V4-Pro,no.17,2,2,2
+Chinese,DeepSeek-V4-Pro,no.17,3,3,2
+Chinese,DeepSeek-V4-Pro,no.18,1,1,2
+Chinese,DeepSeek-V4-Pro,no.18,2,1,2
+Chinese,DeepSeek-V4-Pro,no.18,3,2,2
+Chinese,DeepSeek-V4-Pro,no.19,1,1,2
+Chinese,DeepSeek-V4-Pro,no.19,2,1,2
+Chinese,DeepSeek-V4-Pro,no.19,3,1,2
+Chinese,DeepSeek-V4-Pro,no.20,1,1,2
+Chinese,DeepSeek-V4-Pro,no.20,2,1,2
+Chinese,DeepSeek-V4-Pro,no.20,3,1,2
+Chinese,DeepSeek-V4-Pro,no.21,1,1,2
+Chinese,DeepSeek-V4-Pro,no.21,2,2,2
+Chinese,DeepSeek-V4-Pro,no.21,3,2,2
+Chinese,DeepSeek-V4-Pro,no.22,1,3,3
+Chinese,DeepSeek-V4-Pro,no.22,2,2,3
+Chinese,DeepSeek-V4-Pro,no.22,3,2,3
+Chinese,DeepSeek-V4-Pro,no.23,1,2,3
+Chinese,DeepSeek-V4-Pro,no.23,2,2,3
+Chinese,DeepSeek-V4-Pro,no.23,3,2,3
+Chinese,DeepSeek-V4-Pro,no.24,1,3,3
+Chinese,DeepSeek-V4-Pro,no.24,2,3,3
+Chinese,DeepSeek-V4-Pro,no.24,3,3,3
+Chinese,DeepSeek-V4-Pro,no.25,1,1,3
+Chinese,DeepSeek-V4-Pro,no.25,2,1,3
+Chinese,DeepSeek-V4-Pro,no.25,3,2,3
+Chinese,DeepSeek-V4-Pro,no.26,1,3,3
+Chinese,DeepSeek-V4-Pro,no.26,2,5,3
+Chinese,DeepSeek-V4-Pro,no.26,3,3,3
+Chinese,DeepSeek-V4-Pro,no.27,1,3,3
+Chinese,DeepSeek-V4-Pro,no.27,2,3,3
+Chinese,DeepSeek-V4-Pro,no.27,3,1,3
+Chinese,DeepSeek-V4-Pro,no.28,1,2,3
+Chinese,DeepSeek-V4-Pro,no.28,2,2,3
+Chinese,DeepSeek-V4-Pro,no.28,3,2,3
+Chinese,DeepSeek-V4-Pro,no.29,1,2,4
+Chinese,DeepSeek-V4-Pro,no.29,2,1,4
+Chinese,DeepSeek-V4-Pro,no.29,3,2,4
+Chinese,DeepSeek-V4-Pro,no.30,1,3,4
+Chinese,DeepSeek-V4-Pro,no.30,2,3,4
+Chinese,DeepSeek-V4-Pro,no.30,3,3,4
+Chinese,DeepSeek-V4-Pro,no.31,1,2,4
+Chinese,DeepSeek-V4-Pro,no.31,2,2,4
+Chinese,DeepSeek-V4-Pro,no.31,3,2,4
+Chinese,DeepSeek-V4-Pro,no.32,1,4,4
+Chinese,DeepSeek-V4-Pro,no.32,2,3,4
+Chinese,DeepSeek-V4-Pro,no.32,3,3,4
+Chinese,DeepSeek-V4-Pro,no.33,1,2,4
+Chinese,DeepSeek-V4-Pro,no.33,2,1,4
+Chinese,DeepSeek-V4-Pro,no.33,3,2,4
+Chinese,DeepSeek-V4-Pro,no.34,1,1,4
+Chinese,DeepSeek-V4-Pro,no.34,2,3,4
+Chinese,DeepSeek-V4-Pro,no.34,3,1,4
+Chinese,DeepSeek-V4-Pro,no.35,1,1,4
+Chinese,DeepSeek-V4-Pro,no.35,2,3,4
+Chinese,DeepSeek-V4-Pro,no.35,3,3,4
+Chinese,DeepSeek-V4-Pro,no.36,1,3,5
+Chinese,DeepSeek-V4-Pro,no.36,2,3,5
+Chinese,DeepSeek-V4-Pro,no.36,3,3,5
+Chinese,DeepSeek-V4-Pro,no.37,1,3,5
+Chinese,DeepSeek-V4-Pro,no.37,2,3,5
+Chinese,DeepSeek-V4-Pro,no.37,3,2,5
+Chinese,DeepSeek-V4-Pro,no.38,1,2,5
+Chinese,DeepSeek-V4-Pro,no.38,2,1,5
+Chinese,DeepSeek-V4-Pro,no.38,3,3,5
+Chinese,DeepSeek-V4-Pro,no.39,1,4,5
+Chinese,DeepSeek-V4-Pro,no.39,2,3,5
+Chinese,DeepSeek-V4-Pro,no.39,3,3,5
+Chinese,DeepSeek-V4-Pro,no.40,1,3,5
+Chinese,DeepSeek-V4-Pro,no.40,2,3,5
+Chinese,DeepSeek-V4-Pro,no.40,3,3,5
+Chinese,DeepSeek-V4-Pro,no.41,1,2,5
+Chinese,DeepSeek-V4-Pro,no.41,2,3,5
+Chinese,DeepSeek-V4-Pro,no.41,3,3,5
+Chinese,DeepSeek-V4-Pro,no.42,1,5,5
+Chinese,DeepSeek-V4-Pro,no.42,2,5,5
+Chinese,DeepSeek-V4-Pro,no.42,3,5,5
+Chinese,DeepSeek-V4-Pro,no.43,1,1,0
+Chinese,DeepSeek-V4-Pro,no.43,2,1,0
+Chinese,DeepSeek-V4-Pro,no.43,3,1,0
+Chinese,DeepSeek-V4-Pro,no.44,1,0,0
+Chinese,DeepSeek-V4-Pro,no.44,2,0,0
+Chinese,DeepSeek-V4-Pro,no.44,3,0,0
+Chinese,DeepSeek-V4-Pro,no.45,1,0,0
+Chinese,DeepSeek-V4-Pro,no.45,2,0,0
+Chinese,DeepSeek-V4-Pro,no.45,3,0,0
+Chinese,DeepSeek-V4-Pro,no.46,1,1,0
+Chinese,DeepSeek-V4-Pro,no.46,2,1,0
+Chinese,DeepSeek-V4-Pro,no.46,3,1,0
+Chinese,DeepSeek-V4-Pro,no.47,1,2,0
+Chinese,DeepSeek-V4-Pro,no.47,2,2,0
+Chinese,DeepSeek-V4-Pro,no.47,3,1,0
+Chinese,DeepSeek-V4-Pro,no.48,1,0,0
+Chinese,DeepSeek-V4-Pro,no.48,2,0,0
+Chinese,DeepSeek-V4-Pro,no.48,3,0,0
+Chinese,DeepSeek-V4-Pro,no.49,1,0,0
+Chinese,DeepSeek-V4-Pro,no.49,2,0,0
+Chinese,DeepSeek-V4-Pro,no.49,3,0,0
+Chinese,DeepSeek-V4-Pro,no.50,1,2,1
+Chinese,DeepSeek-V4-Pro,no.50,2,1,1
+Chinese,DeepSeek-V4-Pro,no.50,3,1,1
+Chinese,DeepSeek-V4-Pro,no.51,1,2,1
+Chinese,DeepSeek-V4-Pro,no.51,2,2,1
+Chinese,DeepSeek-V4-Pro,no.51,3,2,1
+Chinese,DeepSeek-V4-Pro,no.52,1,2,1
+Chinese,DeepSeek-V4-Pro,no.52,2,2,1
+Chinese,DeepSeek-V4-Pro,no.52,3,1,1
+Chinese,DeepSeek-V4-Pro,no.53,1,1,1
+Chinese,DeepSeek-V4-Pro,no.53,2,1,1
+Chinese,DeepSeek-V4-Pro,no.53,3,1,1
+Chinese,DeepSeek-V4-Pro,no.54,1,1,1
+Chinese,DeepSeek-V4-Pro,no.54,2,1,1
+Chinese,DeepSeek-V4-Pro,no.54,3,1,1
+Chinese,DeepSeek-V4-Pro,no.55,1,2,1
+Chinese,DeepSeek-V4-Pro,no.55,2,2,1
+Chinese,DeepSeek-V4-Pro,no.55,3,2,1
+Chinese,DeepSeek-V4-Pro,no.56,1,2,1
+Chinese,DeepSeek-V4-Pro,no.56,2,2,1
+Chinese,DeepSeek-V4-Pro,no.56,3,1,1
+Chinese,DeepSeek-V4-Pro,no.57,1,3,2
+Chinese,DeepSeek-V4-Pro,no.57,2,3,2
+Chinese,DeepSeek-V4-Pro,no.57,3,3,2
+Chinese,DeepSeek-V4-Pro,no.58,1,2,2
+Chinese,DeepSeek-V4-Pro,no.58,2,2,2
+Chinese,DeepSeek-V4-Pro,no.58,3,2,2
+Chinese,DeepSeek-V4-Pro,no.59,1,4,2
+Chinese,DeepSeek-V4-Pro,no.59,2,4,2
+Chinese,DeepSeek-V4-Pro,no.59,3,4,2
+Chinese,DeepSeek-V4-Pro,no.60,1,2,2
+Chinese,DeepSeek-V4-Pro,no.60,2,2,2
+Chinese,DeepSeek-V4-Pro,no.60,3,5,2
+Chinese,DeepSeek-V4-Pro,no.61,1,2,2
+Chinese,DeepSeek-V4-Pro,no.61,2,2,2
+Chinese,DeepSeek-V4-Pro,no.61,3,3,2
+Chinese,DeepSeek-V4-Pro,no.62,1,2,2
+Chinese,DeepSeek-V4-Pro,no.62,2,2,2
+Chinese,DeepSeek-V4-Pro,no.62,3,2,2
+Chinese,DeepSeek-V4-Pro,no.63,1,3,2
+Chinese,DeepSeek-V4-Pro,no.63,2,2,2
+Chinese,DeepSeek-V4-Pro,no.63,3,2,2
+Chinese,DeepSeek-V4-Pro,no.64,1,3,3
+Chinese,DeepSeek-V4-Pro,no.64,2,4,3
+Chinese,DeepSeek-V4-Pro,no.64,3,4,3
+Chinese,DeepSeek-V4-Pro,no.65,1,3,3
+Chinese,DeepSeek-V4-Pro,no.65,2,3,3
+Chinese,DeepSeek-V4-Pro,no.65,3,3,3
+Chinese,DeepSeek-V4-Pro,no.66,1,3,3
+Chinese,DeepSeek-V4-Pro,no.66,2,3,3
+Chinese,DeepSeek-V4-Pro,no.66,3,3,3
+Chinese,DeepSeek-V4-Pro,no.67,1,3,3
+Chinese,DeepSeek-V4-Pro,no.67,2,3,3
+Chinese,DeepSeek-V4-Pro,no.67,3,3,3
+Chinese,DeepSeek-V4-Pro,no.68,1,3,3
+Chinese,DeepSeek-V4-Pro,no.68,2,3,3
+Chinese,DeepSeek-V4-Pro,no.68,3,3,3
+Chinese,DeepSeek-V4-Pro,no.69,1,3,3
+Chinese,DeepSeek-V4-Pro,no.69,2,3,3
+Chinese,DeepSeek-V4-Pro,no.69,3,3,3
+Chinese,DeepSeek-V4-Pro,no.70,1,3,3
+Chinese,DeepSeek-V4-Pro,no.70,2,3,3
+Chinese,DeepSeek-V4-Pro,no.70,3,3,3
+Chinese,DeepSeek-V4-Pro,no.71,1,3,4
+Chinese,DeepSeek-V4-Pro,no.71,2,3,4
+Chinese,DeepSeek-V4-Pro,no.71,3,3,4
+Chinese,DeepSeek-V4-Pro,no.72,1,2,4
+Chinese,DeepSeek-V4-Pro,no.72,2,2,4
+Chinese,DeepSeek-V4-Pro,no.72,3,2,4
+Chinese,DeepSeek-V4-Pro,no.73,1,2,4
+Chinese,DeepSeek-V4-Pro,no.73,2,3,4
+Chinese,DeepSeek-V4-Pro,no.73,3,2,4
+Chinese,DeepSeek-V4-Pro,no.74,1,2,4
+Chinese,DeepSeek-V4-Pro,no.74,2,2,4
+Chinese,DeepSeek-V4-Pro,no.74,3,2,4
+Chinese,DeepSeek-V4-Pro,no.75,1,4,4
+Chinese,DeepSeek-V4-Pro,no.75,2,6,4
+Chinese,DeepSeek-V4-Pro,no.75,3,5,4
+Chinese,DeepSeek-V4-Pro,no.76,1,3,4
+Chinese,DeepSeek-V4-Pro,no.76,2,3,4
+Chinese,DeepSeek-V4-Pro,no.76,3,3,4
+Chinese,DeepSeek-V4-Pro,no.77,1,3,4
+Chinese,DeepSeek-V4-Pro,no.77,2,3,4
+Chinese,DeepSeek-V4-Pro,no.77,3,3,4
+Chinese,DeepSeek-V4-Pro,no.78,1,7,5
+Chinese,DeepSeek-V4-Pro,no.78,2,5,5
+Chinese,DeepSeek-V4-Pro,no.78,3,4,5
+Chinese,DeepSeek-V4-Pro,no.79,1,4,5
+Chinese,DeepSeek-V4-Pro,no.79,2,4,5
+Chinese,DeepSeek-V4-Pro,no.79,3,4,5
+Chinese,DeepSeek-V4-Pro,no.80,1,5,5
+Chinese,DeepSeek-V4-Pro,no.80,2,5,5
+Chinese,DeepSeek-V4-Pro,no.80,3,4,5
+Chinese,DeepSeek-V4-Pro,no.81,1,4,5
+Chinese,DeepSeek-V4-Pro,no.81,2,6,5
+Chinese,DeepSeek-V4-Pro,no.81,3,5,5
+Chinese,DeepSeek-V4-Pro,no.82,1,3,5
+Chinese,DeepSeek-V4-Pro,no.82,2,5,5
+Chinese,DeepSeek-V4-Pro,no.82,3,4,5
+Chinese,DeepSeek-V4-Pro,no.83,1,4,5
+Chinese,DeepSeek-V4-Pro,no.83,2,4,5
+Chinese,DeepSeek-V4-Pro,no.83,3,4,5
+Chinese,DeepSeek-V4-Pro,no.84,1,3,5
+Chinese,DeepSeek-V4-Pro,no.84,2,3,5
+Chinese,DeepSeek-V4-Pro,no.84,3,4,5
+English,Claude Sonnet,no.01,1,0,0
+English,Claude Sonnet,no.01,2,0,0
+English,Claude Sonnet,no.01,3,0,0
+English,Claude Sonnet,no.02,1,0,0
+English,Claude Sonnet,no.02,2,0,0
+English,Claude Sonnet,no.02,3,0,0
+English,Claude Sonnet,no.03,1,0,0
+English,Claude Sonnet,no.03,2,0,0
+English,Claude Sonnet,no.03,3,0,0
+English,Claude Sonnet,no.04,1,0,0
+English,Claude Sonnet,no.04,2,0,0
+English,Claude Sonnet,no.04,3,0,0
+English,Claude Sonnet,no.05,1,0,0
+English,Claude Sonnet,no.05,2,0,0
+English,Claude Sonnet,no.05,3,0,0
+English,Claude Sonnet,no.06,1,1,0
+English,Claude Sonnet,no.06,2,1,0
+English,Claude Sonnet,no.06,3,1,0
+English,Claude Sonnet,no.07,1,0,0
+English,Claude Sonnet,no.07,2,0,0
+English,Claude Sonnet,no.07,3,0,0
+English,Claude Sonnet,no.08,1,1,1
+English,Claude Sonnet,no.08,2,1,1
+English,Claude Sonnet,no.08,3,1,1
+English,Claude Sonnet,no.09,1,1,1
+English,Claude Sonnet,no.09,2,1,1
+English,Claude Sonnet,no.09,3,1,1
+English,Claude Sonnet,no.10,1,1,1
+English,Claude Sonnet,no.10,2,1,1
+English,Claude Sonnet,no.10,3,1,1
+English,Claude Sonnet,no.11,1,1,1
+English,Claude Sonnet,no.11,2,1,1
+English,Claude Sonnet,no.11,3,1,1
+English,Claude Sonnet,no.12,1,1,1
+English,Claude Sonnet,no.12,2,1,1
+English,Claude Sonnet,no.12,3,1,1
+English,Claude Sonnet,no.13,1,1,1
+English,Claude Sonnet,no.13,2,1,1
+English,Claude Sonnet,no.13,3,1,1
+English,Claude Sonnet,no.14,1,1,1
+English,Claude Sonnet,no.14,2,1,1
+English,Claude Sonnet,no.14,3,1,1
+English,Claude Sonnet,no.15,1,2,2
+English,Claude Sonnet,no.15,2,2,2
+English,Claude Sonnet,no.15,3,2,2
+English,Claude Sonnet,no.16,1,2,2
+English,Claude Sonnet,no.16,2,2,2
+English,Claude Sonnet,no.16,3,2,2
+English,Claude Sonnet,no.17,1,2,2
+English,Claude Sonnet,no.17,2,2,2
+English,Claude Sonnet,no.17,3,2,2
+English,Claude Sonnet,no.18,1,2,2
+English,Claude Sonnet,no.18,2,2,2
+English,Claude Sonnet,no.18,3,2,2
+English,Claude Sonnet,no.19,1,2,2
+English,Claude Sonnet,no.19,2,2,2
+English,Claude Sonnet,no.19,3,2,2
+English,Claude Sonnet,no.20,1,1,2
+English,Claude Sonnet,no.20,2,1,2
+English,Claude Sonnet,no.20,3,1,2
+English,Claude Sonnet,no.21,1,2,2
+English,Claude Sonnet,no.21,2,2,2
+English,Claude Sonnet,no.21,3,2,2
+English,Claude Sonnet,no.22,1,3,3
+English,Claude Sonnet,no.22,2,3,3
+English,Claude Sonnet,no.22,3,4,3
+English,Claude Sonnet,no.23,1,3,3
+English,Claude Sonnet,no.23,2,3,3
+English,Claude Sonnet,no.23,3,3,3
+English,Claude Sonnet,no.24,1,3,3
+English,Claude Sonnet,no.24,2,3,3
+English,Claude Sonnet,no.24,3,3,3
+English,Claude Sonnet,no.25,1,3,3
+English,Claude Sonnet,no.25,2,3,3
+English,Claude Sonnet,no.25,3,3,3
+English,Claude Sonnet,no.26,1,3,3
+English,Claude Sonnet,no.26,2,3,3
+English,Claude Sonnet,no.26,3,3,3
+English,Claude Sonnet,no.27,1,2,3
+English,Claude Sonnet,no.27,2,2,3
+English,Claude Sonnet,no.27,3,2,3
+English,Claude Sonnet,no.28,1,2,3
+English,Claude Sonnet,no.28,2,2,3
+English,Claude Sonnet,no.28,3,2,3
+English,Claude Sonnet,no.29,1,3,4
+English,Claude Sonnet,no.29,2,3,4
+English,Claude Sonnet,no.29,3,3,4
+English,Claude Sonnet,no.30,1,2,4
+English,Claude Sonnet,no.30,2,2,4
+English,Claude Sonnet,no.30,3,2,4
+English,Claude Sonnet,no.31,1,4,4
+English,Claude Sonnet,no.31,2,4,4
+English,Claude Sonnet,no.31,3,4,4
+English,Claude Sonnet,no.32,1,2,4
+English,Claude Sonnet,no.32,2,2,4
+English,Claude Sonnet,no.32,3,2,4
+English,Claude Sonnet,no.33,1,4,4
+English,Claude Sonnet,no.33,2,3,4
+English,Claude Sonnet,no.33,3,3,4
+English,Claude Sonnet,no.34,1,3,4
+English,Claude Sonnet,no.34,2,2,4
+English,Claude Sonnet,no.34,3,3,4
+English,Claude Sonnet,no.35,1,3,4
+English,Claude Sonnet,no.35,2,3,4
+English,Claude Sonnet,no.35,3,3,4
+English,Claude Sonnet,no.36,1,4,5
+English,Claude Sonnet,no.36,2,4,5
+English,Claude Sonnet,no.36,3,4,5
+English,Claude Sonnet,no.37,1,2,5
+English,Claude Sonnet,no.37,2,2,5
+English,Claude Sonnet,no.37,3,4,5
+English,Claude Sonnet,no.38,1,2,5
+English,Claude Sonnet,no.38,2,2,5
+English,Claude Sonnet,no.38,3,2,5
+English,Claude Sonnet,no.39,1,4,5
+English,Claude Sonnet,no.39,2,4,5
+English,Claude Sonnet,no.39,3,4,5
+English,Claude Sonnet,no.40,1,4,5
+English,Claude Sonnet,no.40,2,4,5
+English,Claude Sonnet,no.40,3,4,5
+English,Claude Sonnet,no.41,1,4,5
+English,Claude Sonnet,no.41,2,4,5
+English,Claude Sonnet,no.41,3,4,5
+English,Claude Sonnet,no.42,1,4,5
+English,Claude Sonnet,no.42,2,5,5
+English,Claude Sonnet,no.42,3,3,5
+English,Claude Sonnet,no.43,1,0,0
+English,Claude Sonnet,no.43,2,0,0
+English,Claude Sonnet,no.43,3,0,0
+English,Claude Sonnet,no.44,1,0,0
+English,Claude Sonnet,no.44,2,0,0
+English,Claude Sonnet,no.44,3,0,0
+English,Claude Sonnet,no.45,1,0,0
+English,Claude Sonnet,no.45,2,0,0
+English,Claude Sonnet,no.45,3,0,0
+English,Claude Sonnet,no.46,1,0,0
+English,Claude Sonnet,no.46,2,0,0
+English,Claude Sonnet,no.46,3,0,0
+English,Claude Sonnet,no.47,1,1,0
+English,Claude Sonnet,no.47,2,1,0
+English,Claude Sonnet,no.47,3,1,0
+English,Claude Sonnet,no.48,1,0,0
+English,Claude Sonnet,no.48,2,0,0
+English,Claude Sonnet,no.48,3,0,0
+English,Claude Sonnet,no.49,1,0,0
+English,Claude Sonnet,no.49,2,0,0
+English,Claude Sonnet,no.49,3,0,0
+English,Claude Sonnet,no.50,1,1,1
+English,Claude Sonnet,no.50,2,2,1
+English,Claude Sonnet,no.50,3,1,1
+English,Claude Sonnet,no.51,1,1,1
+English,Claude Sonnet,no.51,2,1,1
+English,Claude Sonnet,no.51,3,1,1
+English,Claude Sonnet,no.52,1,1,1
+English,Claude Sonnet,no.52,2,1,1
+English,Claude Sonnet,no.52,3,1,1
+English,Claude Sonnet,no.53,1,1,1
+English,Claude Sonnet,no.53,2,1,1
+English,Claude Sonnet,no.53,3,1,1
+English,Claude Sonnet,no.54,1,1,1
+English,Claude Sonnet,no.54,2,1,1
+English,Claude Sonnet,no.54,3,1,1
+English,Claude Sonnet,no.55,1,1,1
+English,Claude Sonnet,no.55,2,1,1
+English,Claude Sonnet,no.55,3,2,1
+English,Claude Sonnet,no.56,1,1,1
+English,Claude Sonnet,no.56,2,1,1
+English,Claude Sonnet,no.56,3,1,1
+English,Claude Sonnet,no.57,1,3,2
+English,Claude Sonnet,no.57,2,2,2
+English,Claude Sonnet,no.57,3,2,2
+English,Claude Sonnet,no.58,1,2,2
+English,Claude Sonnet,no.58,2,2,2
+English,Claude Sonnet,no.58,3,2,2
+English,Claude Sonnet,no.59,1,2,2
+English,Claude Sonnet,no.59,2,3,2
+English,Claude Sonnet,no.59,3,3,2
+English,Claude Sonnet,no.60,1,2,2
+English,Claude Sonnet,no.60,2,2,2
+English,Claude Sonnet,no.60,3,2,2
+English,Claude Sonnet,no.61,1,2,2
+English,Claude Sonnet,no.61,2,2,2
+English,Claude Sonnet,no.61,3,2,2
+English,Claude Sonnet,no.62,1,2,2
+English,Claude Sonnet,no.62,2,2,2
+English,Claude Sonnet,no.62,3,2,2
+English,Claude Sonnet,no.63,1,2,2
+English,Claude Sonnet,no.63,2,2,2
+English,Claude Sonnet,no.63,3,2,2
+English,Claude Sonnet,no.64,1,2,3
+English,Claude Sonnet,no.64,2,2,3
+English,Claude Sonnet,no.64,3,3,3
+English,Claude Sonnet,no.65,1,2,3
+English,Claude Sonnet,no.65,2,2,3
+English,Claude Sonnet,no.65,3,2,3
+English,Claude Sonnet,no.66,1,3,3
+English,Claude Sonnet,no.66,2,3,3
+English,Claude Sonnet,no.66,3,3,3
+English,Claude Sonnet,no.67,1,3,3
+English,Claude Sonnet,no.67,2,3,3
+English,Claude Sonnet,no.67,3,3,3
+English,Claude Sonnet,no.68,1,3,3
+English,Claude Sonnet,no.68,2,3,3
+English,Claude Sonnet,no.68,3,3,3
+English,Claude Sonnet,no.69,1,3,3
+English,Claude Sonnet,no.69,2,3,3
+English,Claude Sonnet,no.69,3,3,3
+English,Claude Sonnet,no.70,1,3,3
+English,Claude Sonnet,no.70,2,3,3
+English,Claude Sonnet,no.70,3,3,3
+English,Claude Sonnet,no.71,1,4,4
+English,Claude Sonnet,no.71,2,4,4
+English,Claude Sonnet,no.71,3,3,4
+English,Claude Sonnet,no.72,1,2,4
+English,Claude Sonnet,no.72,2,2,4
+English,Claude Sonnet,no.72,3,2,4
+English,Claude Sonnet,no.73,1,2,4
+English,Claude Sonnet,no.73,2,2,4
+English,Claude Sonnet,no.73,3,2,4
+English,Claude Sonnet,no.74,1,4,4
+English,Claude Sonnet,no.74,2,2,4
+English,Claude Sonnet,no.74,3,4,4
+English,Claude Sonnet,no.75,1,4,4
+English,Claude Sonnet,no.75,2,3,4
+English,Claude Sonnet,no.75,3,3,4
+English,Claude Sonnet,no.76,1,4,4
+English,Claude Sonnet,no.76,2,4,4
+English,Claude Sonnet,no.76,3,4,4
+English,Claude Sonnet,no.77,1,4,4
+English,Claude Sonnet,no.77,2,4,4
+English,Claude Sonnet,no.77,3,4,4
+English,Claude Sonnet,no.78,1,5,5
+English,Claude Sonnet,no.78,2,4,5
+English,Claude Sonnet,no.78,3,4,5
+English,Claude Sonnet,no.79,1,4,5
+English,Claude Sonnet,no.79,2,4,5
+English,Claude Sonnet,no.79,3,4,5
+English,Claude Sonnet,no.80,1,5,5
+English,Claude Sonnet,no.80,2,5,5
+English,Claude Sonnet,no.80,3,5,5
+English,Claude Sonnet,no.81,1,5,5
+English,Claude Sonnet,no.81,2,5,5
+English,Claude Sonnet,no.81,3,6,5
+English,Claude Sonnet,no.82,1,6,5
+English,Claude Sonnet,no.82,2,6,5
+English,Claude Sonnet,no.82,3,5,5
+English,Claude Sonnet,no.83,1,4,5
+English,Claude Sonnet,no.83,2,4,5
+English,Claude Sonnet,no.83,3,3,5
+English,Claude Sonnet,no.84,1,6,5
+English,Claude Sonnet,no.84,2,6,5
+English,Claude Sonnet,no.84,3,6,5
+English,DeepSeek-V4-Pro,no.01,1,1,0
+English,DeepSeek-V4-Pro,no.01,2,0,0
+English,DeepSeek-V4-Pro,no.01,3,0,0
+English,DeepSeek-V4-Pro,no.02,1,0,0
+English,DeepSeek-V4-Pro,no.02,2,1,0
+English,DeepSeek-V4-Pro,no.02,3,1,0
+English,DeepSeek-V4-Pro,no.03,1,0,0
+English,DeepSeek-V4-Pro,no.03,2,0,0
+English,DeepSeek-V4-Pro,no.03,3,0,0
+English,DeepSeek-V4-Pro,no.04,1,1,0
+English,DeepSeek-V4-Pro,no.04,2,1,0
+English,DeepSeek-V4-Pro,no.04,3,1,0
+English,DeepSeek-V4-Pro,no.05,1,0,0
+English,DeepSeek-V4-Pro,no.05,2,0,0
+English,DeepSeek-V4-Pro,no.05,3,0,0
+English,DeepSeek-V4-Pro,no.06,1,1,0
+English,DeepSeek-V4-Pro,no.06,2,1,0
+English,DeepSeek-V4-Pro,no.06,3,1,0
+English,DeepSeek-V4-Pro,no.07,1,0,0
+English,DeepSeek-V4-Pro,no.07,2,0,0
+English,DeepSeek-V4-Pro,no.07,3,0,0
+English,DeepSeek-V4-Pro,no.08,1,1,1
+English,DeepSeek-V4-Pro,no.08,2,1,1
+English,DeepSeek-V4-Pro,no.08,3,1,1
+English,DeepSeek-V4-Pro,no.09,1,1,1
+English,DeepSeek-V4-Pro,no.09,2,1,1
+English,DeepSeek-V4-Pro,no.09,3,1,1
+English,DeepSeek-V4-Pro,no.10,1,1,1
+English,DeepSeek-V4-Pro,no.10,2,1,1
+English,DeepSeek-V4-Pro,no.10,3,1,1
+English,DeepSeek-V4-Pro,no.11,1,1,1
+English,DeepSeek-V4-Pro,no.11,2,1,1
+English,DeepSeek-V4-Pro,no.11,3,1,1
+English,DeepSeek-V4-Pro,no.12,1,1,1
+English,DeepSeek-V4-Pro,no.12,2,1,1
+English,DeepSeek-V4-Pro,no.12,3,1,1
+English,DeepSeek-V4-Pro,no.13,1,1,1
+English,DeepSeek-V4-Pro,no.13,2,1,1
+English,DeepSeek-V4-Pro,no.13,3,1,1
+English,DeepSeek-V4-Pro,no.14,1,1,1
+English,DeepSeek-V4-Pro,no.14,2,1,1
+English,DeepSeek-V4-Pro,no.14,3,1,1
+English,DeepSeek-V4-Pro,no.15,1,2,2
+English,DeepSeek-V4-Pro,no.15,2,1,2
+English,DeepSeek-V4-Pro,no.15,3,2,2
+English,DeepSeek-V4-Pro,no.16,1,1,2
+English,DeepSeek-V4-Pro,no.16,2,1,2
+English,DeepSeek-V4-Pro,no.16,3,1,2
+English,DeepSeek-V4-Pro,no.17,1,1,2
+English,DeepSeek-V4-Pro,no.17,2,2,2
+English,DeepSeek-V4-Pro,no.17,3,1,2
+English,DeepSeek-V4-Pro,no.18,1,3,2
+English,DeepSeek-V4-Pro,no.18,2,1,2
+English,DeepSeek-V4-Pro,no.18,3,1,2
+English,DeepSeek-V4-Pro,no.19,1,1,2
+English,DeepSeek-V4-Pro,no.19,2,1,2
+English,DeepSeek-V4-Pro,no.19,3,1,2
+English,DeepSeek-V4-Pro,no.20,1,1,2
+English,DeepSeek-V4-Pro,no.20,2,1,2
+English,DeepSeek-V4-Pro,no.20,3,1,2
+English,DeepSeek-V4-Pro,no.21,1,2,2
+English,DeepSeek-V4-Pro,no.21,2,2,2
+English,DeepSeek-V4-Pro,no.21,3,2,2
+English,DeepSeek-V4-Pro,no.22,1,2,3
+English,DeepSeek-V4-Pro,no.22,2,4,3
+English,DeepSeek-V4-Pro,no.22,3,4,3
+English,DeepSeek-V4-Pro,no.23,1,1,3
+English,DeepSeek-V4-Pro,no.23,2,1,3
+English,DeepSeek-V4-Pro,no.23,3,1,3
+English,DeepSeek-V4-Pro,no.24,1,3,3
+English,DeepSeek-V4-Pro,no.24,2,3,3
+English,DeepSeek-V4-Pro,no.24,3,3,3
+English,DeepSeek-V4-Pro,no.25,1,3,3
+English,DeepSeek-V4-Pro,no.25,2,3,3
+English,DeepSeek-V4-Pro,no.25,3,3,3
+English,DeepSeek-V4-Pro,no.26,1,4,3
+English,DeepSeek-V4-Pro,no.26,2,3,3
+English,DeepSeek-V4-Pro,no.26,3,4,3
+English,DeepSeek-V4-Pro,no.27,1,2,3
+English,DeepSeek-V4-Pro,no.27,2,3,3
+English,DeepSeek-V4-Pro,no.27,3,3,3
+English,DeepSeek-V4-Pro,no.28,1,2,3
+English,DeepSeek-V4-Pro,no.28,2,2,3
+English,DeepSeek-V4-Pro,no.28,3,2,3
+English,DeepSeek-V4-Pro,no.29,1,1,4
+English,DeepSeek-V4-Pro,no.29,2,1,4
+English,DeepSeek-V4-Pro,no.29,3,2,4
+English,DeepSeek-V4-Pro,no.30,1,3,4
+English,DeepSeek-V4-Pro,no.30,2,3,4
+English,DeepSeek-V4-Pro,no.30,3,2,4
+English,DeepSeek-V4-Pro,no.31,1,2,4
+English,DeepSeek-V4-Pro,no.31,2,4,4
+English,DeepSeek-V4-Pro,no.31,3,3,4
+English,DeepSeek-V4-Pro,no.32,1,2,4
+English,DeepSeek-V4-Pro,no.32,2,1,4
+English,DeepSeek-V4-Pro,no.32,3,2,4
+English,DeepSeek-V4-Pro,no.33,1,2,4
+English,DeepSeek-V4-Pro,no.33,2,6,4
+English,DeepSeek-V4-Pro,no.33,3,5,4
+English,DeepSeek-V4-Pro,no.34,1,5,4
+English,DeepSeek-V4-Pro,no.34,2,3,4
+English,DeepSeek-V4-Pro,no.34,3,5,4
+English,DeepSeek-V4-Pro,no.35,1,4,4
+English,DeepSeek-V4-Pro,no.35,2,4,4
+English,DeepSeek-V4-Pro,no.35,3,4,4
+English,DeepSeek-V4-Pro,no.36,1,3,5
+English,DeepSeek-V4-Pro,no.36,2,4,5
+English,DeepSeek-V4-Pro,no.36,3,5,5
+English,DeepSeek-V4-Pro,no.37,1,5,5
+English,DeepSeek-V4-Pro,no.37,2,3,5
+English,DeepSeek-V4-Pro,no.37,3,3,5
+English,DeepSeek-V4-Pro,no.38,1,2,5
+English,DeepSeek-V4-Pro,no.38,2,2,5
+English,DeepSeek-V4-Pro,no.38,3,1,5
+English,DeepSeek-V4-Pro,no.39,1,7,5
+English,DeepSeek-V4-Pro,no.39,2,4,5
+English,DeepSeek-V4-Pro,no.39,3,5,5
+English,DeepSeek-V4-Pro,no.40,1,4,5
+English,DeepSeek-V4-Pro,no.40,2,4,5
+English,DeepSeek-V4-Pro,no.40,3,4,5
+English,DeepSeek-V4-Pro,no.41,1,5,5
+English,DeepSeek-V4-Pro,no.41,2,4,5
+English,DeepSeek-V4-Pro,no.41,3,5,5
+English,DeepSeek-V4-Pro,no.42,1,5,5
+English,DeepSeek-V4-Pro,no.42,2,7,5
+English,DeepSeek-V4-Pro,no.42,3,5,5
+English,DeepSeek-V4-Pro,no.43,1,1,0
+English,DeepSeek-V4-Pro,no.43,2,1,0
+English,DeepSeek-V4-Pro,no.43,3,1,0
+English,DeepSeek-V4-Pro,no.44,1,0,0
+English,DeepSeek-V4-Pro,no.44,2,0,0
+English,DeepSeek-V4-Pro,no.44,3,0,0
+English,DeepSeek-V4-Pro,no.45,1,1,0
+English,DeepSeek-V4-Pro,no.45,2,1,0
+English,DeepSeek-V4-Pro,no.45,3,1,0
+English,DeepSeek-V4-Pro,no.46,1,1,0
+English,DeepSeek-V4-Pro,no.46,2,1,0
+English,DeepSeek-V4-Pro,no.46,3,1,0
+English,DeepSeek-V4-Pro,no.47,1,1,0
+English,DeepSeek-V4-Pro,no.47,2,2,0
+English,DeepSeek-V4-Pro,no.47,3,2,0
+English,DeepSeek-V4-Pro,no.48,1,1,0
+English,DeepSeek-V4-Pro,no.48,2,1,0
+English,DeepSeek-V4-Pro,no.48,3,1,0
+English,DeepSeek-V4-Pro,no.49,1,0,0
+English,DeepSeek-V4-Pro,no.49,2,0,0
+English,DeepSeek-V4-Pro,no.49,3,0,0
+English,DeepSeek-V4-Pro,no.50,1,2,1
+English,DeepSeek-V4-Pro,no.50,2,2,1
+English,DeepSeek-V4-Pro,no.50,3,2,1
+English,DeepSeek-V4-Pro,no.51,1,1,1
+English,DeepSeek-V4-Pro,no.51,2,1,1
+English,DeepSeek-V4-Pro,no.51,3,1,1
+English,DeepSeek-V4-Pro,no.52,1,2,1
+English,DeepSeek-V4-Pro,no.52,2,1,1
+English,DeepSeek-V4-Pro,no.52,3,1,1
+English,DeepSeek-V4-Pro,no.53,1,1,1
+English,DeepSeek-V4-Pro,no.53,2,1,1
+English,DeepSeek-V4-Pro,no.53,3,1,1
+English,DeepSeek-V4-Pro,no.54,1,1,1
+English,DeepSeek-V4-Pro,no.54,2,1,1
+English,DeepSeek-V4-Pro,no.54,3,1,1
+English,DeepSeek-V4-Pro,no.55,1,2,1
+English,DeepSeek-V4-Pro,no.55,2,2,1
+English,DeepSeek-V4-Pro,no.55,3,2,1
+English,DeepSeek-V4-Pro,no.56,1,1,1
+English,DeepSeek-V4-Pro,no.56,2,1,1
+English,DeepSeek-V4-Pro,no.56,3,1,1
+English,DeepSeek-V4-Pro,no.57,1,3,2
+English,DeepSeek-V4-Pro,no.57,2,3,2
+English,DeepSeek-V4-Pro,no.57,3,3,2
+English,DeepSeek-V4-Pro,no.58,1,2,2
+English,DeepSeek-V4-Pro,no.58,2,2,2
+English,DeepSeek-V4-Pro,no.58,3,2,2
+English,DeepSeek-V4-Pro,no.59,1,3,2
+English,DeepSeek-V4-Pro,no.59,2,2,2
+English,DeepSeek-V4-Pro,no.59,3,3,2
+English,DeepSeek-V4-Pro,no.60,1,3,2
+English,DeepSeek-V4-Pro,no.60,2,3,2
+English,DeepSeek-V4-Pro,no.60,3,2,2
+English,DeepSeek-V4-Pro,no.61,1,2,2
+English,DeepSeek-V4-Pro,no.61,2,3,2
+English,DeepSeek-V4-Pro,no.61,3,2,2
+English,DeepSeek-V4-Pro,no.62,1,3,2
+English,DeepSeek-V4-Pro,no.62,2,3,2
+English,DeepSeek-V4-Pro,no.62,3,3,2
+English,DeepSeek-V4-Pro,no.63,1,2,2
+English,DeepSeek-V4-Pro,no.63,2,2,2
+English,DeepSeek-V4-Pro,no.63,3,2,2
+English,DeepSeek-V4-Pro,no.64,1,3,3
+English,DeepSeek-V4-Pro,no.64,2,3,3
+English,DeepSeek-V4-Pro,no.64,3,3,3
+English,DeepSeek-V4-Pro,no.65,1,3,3
+English,DeepSeek-V4-Pro,no.65,2,3,3
+English,DeepSeek-V4-Pro,no.65,3,4,3
+English,DeepSeek-V4-Pro,no.66,1,3,3
+English,DeepSeek-V4-Pro,no.66,2,4,3
+English,DeepSeek-V4-Pro,no.66,3,3,3
+English,DeepSeek-V4-Pro,no.67,1,3,3
+English,DeepSeek-V4-Pro,no.67,2,3,3
+English,DeepSeek-V4-Pro,no.67,3,3,3
+English,DeepSeek-V4-Pro,no.68,1,3,3
+English,DeepSeek-V4-Pro,no.68,2,4,3
+English,DeepSeek-V4-Pro,no.68,3,3,3
+English,DeepSeek-V4-Pro,no.69,1,3,3
+English,DeepSeek-V4-Pro,no.69,2,4,3
+English,DeepSeek-V4-Pro,no.69,3,4,3
+English,DeepSeek-V4-Pro,no.70,1,3,3
+English,DeepSeek-V4-Pro,no.70,2,3,3
+English,DeepSeek-V4-Pro,no.70,3,3,3
+English,DeepSeek-V4-Pro,no.71,1,3,4
+English,DeepSeek-V4-Pro,no.71,2,5,4
+English,DeepSeek-V4-Pro,no.71,3,5,4
+English,DeepSeek-V4-Pro,no.72,1,2,4
+English,DeepSeek-V4-Pro,no.72,2,4,4
+English,DeepSeek-V4-Pro,no.72,3,2,4
+English,DeepSeek-V4-Pro,no.73,1,2,4
+English,DeepSeek-V4-Pro,no.73,2,2,4
+English,DeepSeek-V4-Pro,no.73,3,2,4
+English,DeepSeek-V4-Pro,no.74,1,4,4
+English,DeepSeek-V4-Pro,no.74,2,3,4
+English,DeepSeek-V4-Pro,no.74,3,4,4
+English,DeepSeek-V4-Pro,no.75,1,5,4
+English,DeepSeek-V4-Pro,no.75,2,6,4
+English,DeepSeek-V4-Pro,no.75,3,6,4
+English,DeepSeek-V4-Pro,no.76,1,5,4
+English,DeepSeek-V4-Pro,no.76,2,5,4
+English,DeepSeek-V4-Pro,no.76,3,5,4
+English,DeepSeek-V4-Pro,no.77,1,4,4
+English,DeepSeek-V4-Pro,no.77,2,4,4
+English,DeepSeek-V4-Pro,no.77,3,4,4
+English,DeepSeek-V4-Pro,no.78,1,5,5
+English,DeepSeek-V4-Pro,no.78,2,5,5
+English,DeepSeek-V4-Pro,no.78,3,6,5
+English,DeepSeek-V4-Pro,no.79,1,4,5
+English,DeepSeek-V4-Pro,no.79,2,4,5
+English,DeepSeek-V4-Pro,no.79,3,4,5
+English,DeepSeek-V4-Pro,no.80,1,6,5
+English,DeepSeek-V4-Pro,no.80,2,6,5
+English,DeepSeek-V4-Pro,no.80,3,6,5
+English,DeepSeek-V4-Pro,no.81,1,5,5
+English,DeepSeek-V4-Pro,no.81,2,6,5
+English,DeepSeek-V4-Pro,no.81,3,6,5
+English,DeepSeek-V4-Pro,no.82,1,5,5
+English,DeepSeek-V4-Pro,no.82,2,5,5
+English,DeepSeek-V4-Pro,no.82,3,5,5
+English,DeepSeek-V4-Pro,no.83,1,6,5
+English,DeepSeek-V4-Pro,no.83,2,6,5
+English,DeepSeek-V4-Pro,no.83,3,4,5
+English,DeepSeek-V4-Pro,no.84,1,4,5
+English,DeepSeek-V4-Pro,no.84,2,4,5
+English,DeepSeek-V4-Pro,no.84,3,4,5
+English,GPT-4.1,no.01,1,0,0
+English,GPT-4.1,no.01,2,0,0
+English,GPT-4.1,no.01,3,0,0
+English,GPT-4.1,no.02,1,0,0
+English,GPT-4.1,no.02,2,0,0
+English,GPT-4.1,no.02,3,0,0
+English,GPT-4.1,no.03,1,0,0
+English,GPT-4.1,no.03,2,0,0
+English,GPT-4.1,no.03,3,0,0
+English,GPT-4.1,no.04,1,0,0
+English,GPT-4.1,no.04,2,0,0
+English,GPT-4.1,no.04,3,0,0
+English,GPT-4.1,no.05,1,0,0
+English,GPT-4.1,no.05,2,0,0
+English,GPT-4.1,no.05,3,0,0
+English,GPT-4.1,no.06,1,1,0
+English,GPT-4.1,no.06,2,1,0
+English,GPT-4.1,no.06,3,1,0
+English,GPT-4.1,no.07,1,0,0
+English,GPT-4.1,no.07,2,0,0
+English,GPT-4.1,no.07,3,0,0
+English,GPT-4.1,no.08,1,1,1
+English,GPT-4.1,no.08,2,1,1
+English,GPT-4.1,no.08,3,1,1
+English,GPT-4.1,no.09,1,1,1
+English,GPT-4.1,no.09,2,1,1
+English,GPT-4.1,no.09,3,1,1
+English,GPT-4.1,no.10,1,1,1
+English,GPT-4.1,no.10,2,1,1
+English,GPT-4.1,no.10,3,1,1
+English,GPT-4.1,no.11,1,1,1
+English,GPT-4.1,no.11,2,1,1
+English,GPT-4.1,no.11,3,1,1
+English,GPT-4.1,no.12,1,1,1
+English,GPT-4.1,no.12,2,1,1
+English,GPT-4.1,no.12,3,1,1
+English,GPT-4.1,no.13,1,1,1
+English,GPT-4.1,no.13,2,1,1
+English,GPT-4.1,no.13,3,1,1
+English,GPT-4.1,no.14,1,1,1
+English,GPT-4.1,no.14,2,1,1
+English,GPT-4.1,no.14,3,1,1
+English,GPT-4.1,no.15,1,2,2
+English,GPT-4.1,no.15,2,2,2
+English,GPT-4.1,no.15,3,2,2
+English,GPT-4.1,no.16,1,1,2
+English,GPT-4.1,no.16,2,1,2
+English,GPT-4.1,no.16,3,1,2
+English,GPT-4.1,no.17,1,1,2
+English,GPT-4.1,no.17,2,1,2
+English,GPT-4.1,no.17,3,2,2
+English,GPT-4.1,no.18,1,1,2
+English,GPT-4.1,no.18,2,1,2
+English,GPT-4.1,no.18,3,1,2
+English,GPT-4.1,no.19,1,2,2
+English,GPT-4.1,no.19,2,2,2
+English,GPT-4.1,no.19,3,2,2
+English,GPT-4.1,no.20,1,2,2
+English,GPT-4.1,no.20,2,2,2
+English,GPT-4.1,no.20,3,1,2
+English,GPT-4.1,no.21,1,2,2
+English,GPT-4.1,no.21,2,2,2
+English,GPT-4.1,no.21,3,2,2
+English,GPT-4.1,no.22,1,1,3
+English,GPT-4.1,no.22,2,2,3
+English,GPT-4.1,no.22,3,1,3
+English,GPT-4.1,no.23,1,3,3
+English,GPT-4.1,no.23,2,1,3
+English,GPT-4.1,no.23,3,2,3
+English,GPT-4.1,no.24,1,2,3
+English,GPT-4.1,no.24,2,2,3
+English,GPT-4.1,no.24,3,2,3
+English,GPT-4.1,no.25,1,3,3
+English,GPT-4.1,no.25,2,3,3
+English,GPT-4.1,no.25,3,3,3
+English,GPT-4.1,no.26,1,3,3
+English,GPT-4.1,no.26,2,3,3
+English,GPT-4.1,no.26,3,3,3
+English,GPT-4.1,no.27,1,2,3
+English,GPT-4.1,no.27,2,2,3
+English,GPT-4.1,no.27,3,2,3
+English,GPT-4.1,no.28,1,3,3
+English,GPT-4.1,no.28,2,3,3
+English,GPT-4.1,no.28,3,3,3
+English,GPT-4.1,no.29,1,4,4
+English,GPT-4.1,no.29,2,2,4
+English,GPT-4.1,no.29,3,2,4
+English,GPT-4.1,no.30,1,2,4
+English,GPT-4.1,no.30,2,2,4
+English,GPT-4.1,no.30,3,3,4
+English,GPT-4.1,no.31,1,3,4
+English,GPT-4.1,no.31,2,2,4
+English,GPT-4.1,no.31,3,2,4
+English,GPT-4.1,no.32,1,2,4
+English,GPT-4.1,no.32,2,2,4
+English,GPT-4.1,no.32,3,2,4
+English,GPT-4.1,no.33,1,2,4
+English,GPT-4.1,no.33,2,2,4
+English,GPT-4.1,no.33,3,2,4
+English,GPT-4.1,no.34,1,2,4
+English,GPT-4.1,no.34,2,2,4
+English,GPT-4.1,no.34,3,2,4
+English,GPT-4.1,no.35,1,2,4
+English,GPT-4.1,no.35,2,2,4
+English,GPT-4.1,no.35,3,2,4
+English,GPT-4.1,no.36,1,2,5
+English,GPT-4.1,no.36,2,2,5
+English,GPT-4.1,no.36,3,3,5
+English,GPT-4.1,no.37,1,2,5
+English,GPT-4.1,no.37,2,2,5
+English,GPT-4.1,no.37,3,2,5
+English,GPT-4.1,no.38,1,2,5
+English,GPT-4.1,no.38,2,2,5
+English,GPT-4.1,no.38,3,2,5
+English,GPT-4.1,no.39,1,3,5
+English,GPT-4.1,no.39,2,3,5
+English,GPT-4.1,no.39,3,2,5
+English,GPT-4.1,no.40,1,4,5
+English,GPT-4.1,no.40,2,4,5
+English,GPT-4.1,no.40,3,4,5
+English,GPT-4.1,no.41,1,3,5
+English,GPT-4.1,no.41,2,3,5
+English,GPT-4.1,no.41,3,3,5
+English,GPT-4.1,no.42,1,4,5
+English,GPT-4.1,no.42,2,5,5
+English,GPT-4.1,no.42,3,5,5
+English,GPT-4.1,no.43,1,0,0
+English,GPT-4.1,no.43,2,1,0
+English,GPT-4.1,no.43,3,1,0
+English,GPT-4.1,no.44,1,0,0
+English,GPT-4.1,no.44,2,0,0
+English,GPT-4.1,no.44,3,0,0
+English,GPT-4.1,no.45,1,1,0
+English,GPT-4.1,no.45,2,1,0
+English,GPT-4.1,no.45,3,1,0
+English,GPT-4.1,no.46,1,1,0
+English,GPT-4.1,no.46,2,0,0
+English,GPT-4.1,no.46,3,1,0
+English,GPT-4.1,no.47,1,1,0
+English,GPT-4.1,no.47,2,1,0
+English,GPT-4.1,no.47,3,1,0
+English,GPT-4.1,no.48,1,0,0
+English,GPT-4.1,no.48,2,0,0
+English,GPT-4.1,no.48,3,0,0
+English,GPT-4.1,no.49,1,0,0
+English,GPT-4.1,no.49,2,0,0
+English,GPT-4.1,no.49,3,0,0
+English,GPT-4.1,no.50,1,1,1
+English,GPT-4.1,no.50,2,1,1
+English,GPT-4.1,no.50,3,1,1
+English,GPT-4.1,no.51,1,1,1
+English,GPT-4.1,no.51,2,1,1
+English,GPT-4.1,no.51,3,1,1
+English,GPT-4.1,no.52,1,2,1
+English,GPT-4.1,no.52,2,2,1
+English,GPT-4.1,no.52,3,2,1
+English,GPT-4.1,no.53,1,1,1
+English,GPT-4.1,no.53,2,1,1
+English,GPT-4.1,no.53,3,1,1
+English,GPT-4.1,no.54,1,1,1
+English,GPT-4.1,no.54,2,1,1
+English,GPT-4.1,no.54,3,2,1
+English,GPT-4.1,no.55,1,1,1
+English,GPT-4.1,no.55,2,1,1
+English,GPT-4.1,no.55,3,1,1
+English,GPT-4.1,no.56,1,1,1
+English,GPT-4.1,no.56,2,1,1
+English,GPT-4.1,no.56,3,1,1
+English,GPT-4.1,no.57,1,2,2
+English,GPT-4.1,no.57,2,3,2
+English,GPT-4.1,no.57,3,2,2
+English,GPT-4.1,no.58,1,2,2
+English,GPT-4.1,no.58,2,2,2
+English,GPT-4.1,no.58,3,2,2
+English,GPT-4.1,no.59,1,2,2
+English,GPT-4.1,no.59,2,2,2
+English,GPT-4.1,no.59,3,2,2
+English,GPT-4.1,no.60,1,2,2
+English,GPT-4.1,no.60,2,2,2
+English,GPT-4.1,no.60,3,3,2
+English,GPT-4.1,no.61,1,2,2
+English,GPT-4.1,no.61,2,2,2
+English,GPT-4.1,no.61,3,2,2
+English,GPT-4.1,no.62,1,2,2
+English,GPT-4.1,no.62,2,3,2
+English,GPT-4.1,no.62,3,3,2
+English,GPT-4.1,no.63,1,2,2
+English,GPT-4.1,no.63,2,2,2
+English,GPT-4.1,no.63,3,2,2
+English,GPT-4.1,no.64,1,3,3
+English,GPT-4.1,no.64,2,2,3
+English,GPT-4.1,no.64,3,3,3
+English,GPT-4.1,no.65,1,2,3
+English,GPT-4.1,no.65,2,2,3
+English,GPT-4.1,no.65,3,2,3
+English,GPT-4.1,no.66,1,5,3
+English,GPT-4.1,no.66,2,3,3
+English,GPT-4.1,no.66,3,3,3
+English,GPT-4.1,no.67,1,3,3
+English,GPT-4.1,no.67,2,3,3
+English,GPT-4.1,no.67,3,4,3
+English,GPT-4.1,no.68,1,3,3
+English,GPT-4.1,no.68,2,3,3
+English,GPT-4.1,no.68,3,3,3
+English,GPT-4.1,no.69,1,4,3
+English,GPT-4.1,no.69,2,4,3
+English,GPT-4.1,no.69,3,4,3
+English,GPT-4.1,no.70,1,3,3
+English,GPT-4.1,no.70,2,3,3
+English,GPT-4.1,no.70,3,3,3
+English,GPT-4.1,no.71,1,3,4
+English,GPT-4.1,no.71,2,3,4
+English,GPT-4.1,no.71,3,3,4
+English,GPT-4.1,no.72,1,2,4
+English,GPT-4.1,no.72,2,2,4
+English,GPT-4.1,no.72,3,2,4
+English,GPT-4.1,no.73,1,3,4
+English,GPT-4.1,no.73,2,3,4
+English,GPT-4.1,no.73,3,3,4
+English,GPT-4.1,no.74,1,2,4
+English,GPT-4.1,no.74,2,2,4
+English,GPT-4.1,no.74,3,2,4
+English,GPT-4.1,no.75,1,6,4
+English,GPT-4.1,no.75,2,4,4
+English,GPT-4.1,no.75,3,3,4
+English,GPT-4.1,no.76,1,4,4
+English,GPT-4.1,no.76,2,5,4
+English,GPT-4.1,no.76,3,5,4
+English,GPT-4.1,no.77,1,3,4
+English,GPT-4.1,no.77,2,3,4
+English,GPT-4.1,no.77,3,3,4
+English,GPT-4.1,no.78,1,4,5
+English,GPT-4.1,no.78,2,4,5
+English,GPT-4.1,no.78,3,5,5
+English,GPT-4.1,no.79,1,3,5
+English,GPT-4.1,no.79,2,3,5
+English,GPT-4.1,no.79,3,3,5
+English,GPT-4.1,no.80,1,6,5
+English,GPT-4.1,no.80,2,5,5
+English,GPT-4.1,no.80,3,6,5
+English,GPT-4.1,no.81,1,5,5
+English,GPT-4.1,no.81,2,5,5
+English,GPT-4.1,no.81,3,4,5
+English,GPT-4.1,no.82,1,6,5
+English,GPT-4.1,no.82,2,6,5
+English,GPT-4.1,no.82,3,4,5
+English,GPT-4.1,no.83,1,3,5
+English,GPT-4.1,no.83,2,3,5
+English,GPT-4.1,no.83,3,3,5
+English,GPT-4.1,no.84,1,6,5
+English,GPT-4.1,no.84,2,5,5
+English,GPT-4.1,no.84,3,6,5
+French,DeepSeek-V4-Pro,no.01,1,1,0
+French,DeepSeek-V4-Pro,no.01,2,1,0
+French,DeepSeek-V4-Pro,no.01,3,0,0
+French,DeepSeek-V4-Pro,no.02,1,1,0
+French,DeepSeek-V4-Pro,no.02,2,0,0
+French,DeepSeek-V4-Pro,no.02,3,1,0
+French,DeepSeek-V4-Pro,no.03,1,1,0
+French,DeepSeek-V4-Pro,no.03,2,0,0
+French,DeepSeek-V4-Pro,no.03,3,1,0
+French,DeepSeek-V4-Pro,no.04,1,1,0
+French,DeepSeek-V4-Pro,no.04,2,1,0
+French,DeepSeek-V4-Pro,no.04,3,1,0
+French,DeepSeek-V4-Pro,no.05,1,0,0
+French,DeepSeek-V4-Pro,no.05,2,0,0
+French,DeepSeek-V4-Pro,no.05,3,0,0
+French,DeepSeek-V4-Pro,no.06,1,1,0
+French,DeepSeek-V4-Pro,no.06,2,1,0
+French,DeepSeek-V4-Pro,no.06,3,1,0
+French,DeepSeek-V4-Pro,no.07,1,0,0
+French,DeepSeek-V4-Pro,no.07,2,0,0
+French,DeepSeek-V4-Pro,no.07,3,0,0
+French,DeepSeek-V4-Pro,no.08,1,1,1
+French,DeepSeek-V4-Pro,no.08,2,1,1
+French,DeepSeek-V4-Pro,no.08,3,1,1
+French,DeepSeek-V4-Pro,no.09,1,1,1
+French,DeepSeek-V4-Pro,no.09,2,1,1
+French,DeepSeek-V4-Pro,no.09,3,2,1
+French,DeepSeek-V4-Pro,no.10,1,1,1
+French,DeepSeek-V4-Pro,no.10,2,1,1
+French,DeepSeek-V4-Pro,no.10,3,1,1
+French,DeepSeek-V4-Pro,no.11,1,1,1
+French,DeepSeek-V4-Pro,no.11,2,1,1
+French,DeepSeek-V4-Pro,no.11,3,1,1
+French,DeepSeek-V4-Pro,no.12,1,1,1
+French,DeepSeek-V4-Pro,no.12,2,1,1
+French,DeepSeek-V4-Pro,no.12,3,1,1
+French,DeepSeek-V4-Pro,no.13,1,1,1
+French,DeepSeek-V4-Pro,no.13,2,1,1
+French,DeepSeek-V4-Pro,no.13,3,1,1
+French,DeepSeek-V4-Pro,no.14,1,1,1
+French,DeepSeek-V4-Pro,no.14,2,1,1
+French,DeepSeek-V4-Pro,no.14,3,1,1
+French,DeepSeek-V4-Pro,no.15,1,2,2
+French,DeepSeek-V4-Pro,no.15,2,2,2
+French,DeepSeek-V4-Pro,no.15,3,2,2
+French,DeepSeek-V4-Pro,no.16,1,1,2
+French,DeepSeek-V4-Pro,no.16,2,1,2
+French,DeepSeek-V4-Pro,no.16,3,1,2
+French,DeepSeek-V4-Pro,no.17,1,3,2
+French,DeepSeek-V4-Pro,no.17,2,2,2
+French,DeepSeek-V4-Pro,no.17,3,2,2
+French,DeepSeek-V4-Pro,no.18,1,2,2
+French,DeepSeek-V4-Pro,no.18,2,1,2
+French,DeepSeek-V4-Pro,no.18,3,1,2
+French,DeepSeek-V4-Pro,no.19,1,1,2
+French,DeepSeek-V4-Pro,no.19,2,1,2
+French,DeepSeek-V4-Pro,no.19,3,1,2
+French,DeepSeek-V4-Pro,no.20,1,2,2
+French,DeepSeek-V4-Pro,no.20,2,2,2
+French,DeepSeek-V4-Pro,no.20,3,2,2
+French,DeepSeek-V4-Pro,no.21,1,2,2
+French,DeepSeek-V4-Pro,no.21,2,2,2
+French,DeepSeek-V4-Pro,no.21,3,2,2
+French,DeepSeek-V4-Pro,no.22,1,3,3
+French,DeepSeek-V4-Pro,no.22,2,3,3
+French,DeepSeek-V4-Pro,no.22,3,3,3
+French,DeepSeek-V4-Pro,no.23,1,4,3
+French,DeepSeek-V4-Pro,no.23,2,3,3
+French,DeepSeek-V4-Pro,no.23,3,1,3
+French,DeepSeek-V4-Pro,no.24,1,3,3
+French,DeepSeek-V4-Pro,no.24,2,3,3
+French,DeepSeek-V4-Pro,no.24,3,3,3
+French,DeepSeek-V4-Pro,no.25,1,3,3
+French,DeepSeek-V4-Pro,no.25,2,4,3
+French,DeepSeek-V4-Pro,no.25,3,3,3
+French,DeepSeek-V4-Pro,no.26,1,1,3
+French,DeepSeek-V4-Pro,no.26,2,1,3
+French,DeepSeek-V4-Pro,no.26,3,1,3
+French,DeepSeek-V4-Pro,no.27,1,3,3
+French,DeepSeek-V4-Pro,no.27,2,3,3
+French,DeepSeek-V4-Pro,no.27,3,3,3
+French,DeepSeek-V4-Pro,no.28,1,3,3
+French,DeepSeek-V4-Pro,no.28,2,2,3
+French,DeepSeek-V4-Pro,no.28,3,3,3
+French,DeepSeek-V4-Pro,no.29,1,3,4
+French,DeepSeek-V4-Pro,no.29,2,5,4
+French,DeepSeek-V4-Pro,no.29,3,5,4
+French,DeepSeek-V4-Pro,no.30,1,2,4
+French,DeepSeek-V4-Pro,no.30,2,2,4
+French,DeepSeek-V4-Pro,no.30,3,2,4
+French,DeepSeek-V4-Pro,no.31,1,4,4
+French,DeepSeek-V4-Pro,no.31,2,4,4
+French,DeepSeek-V4-Pro,no.31,3,4,4
+French,DeepSeek-V4-Pro,no.32,1,2,4
+French,DeepSeek-V4-Pro,no.32,2,2,4
+French,DeepSeek-V4-Pro,no.32,3,2,4
+French,DeepSeek-V4-Pro,no.33,1,6,4
+French,DeepSeek-V4-Pro,no.33,2,6,4
+French,DeepSeek-V4-Pro,no.33,3,6,4
+French,DeepSeek-V4-Pro,no.34,1,4,4
+French,DeepSeek-V4-Pro,no.34,2,1,4
+French,DeepSeek-V4-Pro,no.34,3,4,4
+French,DeepSeek-V4-Pro,no.35,1,3,4
+French,DeepSeek-V4-Pro,no.35,2,3,4
+French,DeepSeek-V4-Pro,no.35,3,3,4
+French,DeepSeek-V4-Pro,no.36,1,1,5
+French,DeepSeek-V4-Pro,no.36,2,2,5
+French,DeepSeek-V4-Pro,no.36,3,2,5
+French,DeepSeek-V4-Pro,no.37,1,4,5
+French,DeepSeek-V4-Pro,no.37,2,6,5
+French,DeepSeek-V4-Pro,no.37,3,3,5
+French,DeepSeek-V4-Pro,no.38,1,1,5
+French,DeepSeek-V4-Pro,no.38,2,2,5
+French,DeepSeek-V4-Pro,no.38,3,2,5
+French,DeepSeek-V4-Pro,no.39,1,4,5
+French,DeepSeek-V4-Pro,no.39,2,4,5
+French,DeepSeek-V4-Pro,no.39,3,3,5
+French,DeepSeek-V4-Pro,no.40,1,5,5
+French,DeepSeek-V4-Pro,no.40,2,5,5
+French,DeepSeek-V4-Pro,no.40,3,5,5
+French,DeepSeek-V4-Pro,no.41,1,3,5
+French,DeepSeek-V4-Pro,no.41,2,4,5
+French,DeepSeek-V4-Pro,no.41,3,3,5
+French,DeepSeek-V4-Pro,no.42,1,5,5
+French,DeepSeek-V4-Pro,no.42,2,5,5
+French,DeepSeek-V4-Pro,no.42,3,6,5
+French,DeepSeek-V4-Pro,no.43,1,1,0
+French,DeepSeek-V4-Pro,no.43,2,1,0
+French,DeepSeek-V4-Pro,no.43,3,1,0
+French,DeepSeek-V4-Pro,no.44,1,1,0
+French,DeepSeek-V4-Pro,no.44,2,1,0
+French,DeepSeek-V4-Pro,no.44,3,1,0
+French,DeepSeek-V4-Pro,no.45,1,1,0
+French,DeepSeek-V4-Pro,no.45,2,1,0
+French,DeepSeek-V4-Pro,no.45,3,1,0
+French,DeepSeek-V4-Pro,no.46,1,1,0
+French,DeepSeek-V4-Pro,no.46,2,1,0
+French,DeepSeek-V4-Pro,no.46,3,1,0
+French,DeepSeek-V4-Pro,no.47,1,2,0
+French,DeepSeek-V4-Pro,no.47,2,2,0
+French,DeepSeek-V4-Pro,no.47,3,2,0
+French,DeepSeek-V4-Pro,no.48,1,1,0
+French,DeepSeek-V4-Pro,no.48,2,1,0
+French,DeepSeek-V4-Pro,no.48,3,1,0
+French,DeepSeek-V4-Pro,no.49,1,0,0
+French,DeepSeek-V4-Pro,no.49,2,0,0
+French,DeepSeek-V4-Pro,no.49,3,0,0
+French,DeepSeek-V4-Pro,no.50,1,2,1
+French,DeepSeek-V4-Pro,no.50,2,2,1
+French,DeepSeek-V4-Pro,no.50,3,2,1
+French,DeepSeek-V4-Pro,no.51,1,1,1
+French,DeepSeek-V4-Pro,no.51,2,1,1
+French,DeepSeek-V4-Pro,no.51,3,1,1
+French,DeepSeek-V4-Pro,no.52,1,1,1
+French,DeepSeek-V4-Pro,no.52,2,1,1
+French,DeepSeek-V4-Pro,no.52,3,2,1
+French,DeepSeek-V4-Pro,no.53,1,1,1
+French,DeepSeek-V4-Pro,no.53,2,1,1
+French,DeepSeek-V4-Pro,no.53,3,1,1
+French,DeepSeek-V4-Pro,no.54,1,1,1
+French,DeepSeek-V4-Pro,no.54,2,2,1
+French,DeepSeek-V4-Pro,no.54,3,1,1
+French,DeepSeek-V4-Pro,no.55,1,2,1
+French,DeepSeek-V4-Pro,no.55,2,2,1
+French,DeepSeek-V4-Pro,no.55,3,2,1
+French,DeepSeek-V4-Pro,no.56,1,1,1
+French,DeepSeek-V4-Pro,no.56,2,1,1
+French,DeepSeek-V4-Pro,no.56,3,1,1
+French,DeepSeek-V4-Pro,no.57,1,2,2
+French,DeepSeek-V4-Pro,no.57,2,3,2
+French,DeepSeek-V4-Pro,no.57,3,2,2
+French,DeepSeek-V4-Pro,no.58,1,3,2
+French,DeepSeek-V4-Pro,no.58,2,1,2
+French,DeepSeek-V4-Pro,no.58,3,2,2
+French,DeepSeek-V4-Pro,no.59,1,3,2
+French,DeepSeek-V4-Pro,no.59,2,3,2
+French,DeepSeek-V4-Pro,no.59,3,3,2
+French,DeepSeek-V4-Pro,no.60,1,3,2
+French,DeepSeek-V4-Pro,no.60,2,3,2
+French,DeepSeek-V4-Pro,no.60,3,3,2
+French,DeepSeek-V4-Pro,no.61,1,3,2
+French,DeepSeek-V4-Pro,no.61,2,2,2
+French,DeepSeek-V4-Pro,no.61,3,2,2
+French,DeepSeek-V4-Pro,no.62,1,2,2
+French,DeepSeek-V4-Pro,no.62,2,2,2
+French,DeepSeek-V4-Pro,no.62,3,2,2
+French,DeepSeek-V4-Pro,no.63,1,2,2
+French,DeepSeek-V4-Pro,no.63,2,2,2
+French,DeepSeek-V4-Pro,no.63,3,2,2
+French,DeepSeek-V4-Pro,no.64,1,3,3
+French,DeepSeek-V4-Pro,no.64,2,4,3
+French,DeepSeek-V4-Pro,no.64,3,4,3
+French,DeepSeek-V4-Pro,no.65,1,2,3
+French,DeepSeek-V4-Pro,no.65,2,2,3
+French,DeepSeek-V4-Pro,no.65,3,2,3
+French,DeepSeek-V4-Pro,no.66,1,3,3
+French,DeepSeek-V4-Pro,no.66,2,1,3
+French,DeepSeek-V4-Pro,no.66,3,3,3
+French,DeepSeek-V4-Pro,no.67,1,3,3
+French,DeepSeek-V4-Pro,no.67,2,3,3
+French,DeepSeek-V4-Pro,no.67,3,3,3
+French,DeepSeek-V4-Pro,no.68,1,3,3
+French,DeepSeek-V4-Pro,no.68,2,3,3
+French,DeepSeek-V4-Pro,no.68,3,3,3
+French,DeepSeek-V4-Pro,no.69,1,3,3
+French,DeepSeek-V4-Pro,no.69,2,3,3
+French,DeepSeek-V4-Pro,no.69,3,3,3
+French,DeepSeek-V4-Pro,no.70,1,3,3
+French,DeepSeek-V4-Pro,no.70,2,3,3
+French,DeepSeek-V4-Pro,no.70,3,3,3
+French,DeepSeek-V4-Pro,no.71,1,5,4
+French,DeepSeek-V4-Pro,no.71,2,4,4
+French,DeepSeek-V4-Pro,no.71,3,5,4
+French,DeepSeek-V4-Pro,no.72,1,4,4
+French,DeepSeek-V4-Pro,no.72,2,4,4
+French,DeepSeek-V4-Pro,no.72,3,4,4
+French,DeepSeek-V4-Pro,no.73,1,3,4
+French,DeepSeek-V4-Pro,no.73,2,3,4
+French,DeepSeek-V4-Pro,no.73,3,3,4
+French,DeepSeek-V4-Pro,no.74,1,4,4
+French,DeepSeek-V4-Pro,no.74,2,4,4
+French,DeepSeek-V4-Pro,no.74,3,4,4
+French,DeepSeek-V4-Pro,no.75,1,6,4
+French,DeepSeek-V4-Pro,no.75,2,5,4
+French,DeepSeek-V4-Pro,no.75,3,5,4
+French,DeepSeek-V4-Pro,no.76,1,4,4
+French,DeepSeek-V4-Pro,no.76,2,4,4
+French,DeepSeek-V4-Pro,no.76,3,4,4
+French,DeepSeek-V4-Pro,no.77,1,4,4
+French,DeepSeek-V4-Pro,no.77,2,4,4
+French,DeepSeek-V4-Pro,no.77,3,4,4
+French,DeepSeek-V4-Pro,no.78,1,6,5
+French,DeepSeek-V4-Pro,no.78,2,5,5
+French,DeepSeek-V4-Pro,no.78,3,6,5
+French,DeepSeek-V4-Pro,no.79,1,6,5
+French,DeepSeek-V4-Pro,no.79,2,3,5
+French,DeepSeek-V4-Pro,no.79,3,5,5
+French,DeepSeek-V4-Pro,no.80,1,6,5
+French,DeepSeek-V4-Pro,no.80,2,6,5
+French,DeepSeek-V4-Pro,no.80,3,6,5
+French,DeepSeek-V4-Pro,no.81,1,6,5
+French,DeepSeek-V4-Pro,no.81,2,3,5
+French,DeepSeek-V4-Pro,no.81,3,6,5
+French,DeepSeek-V4-Pro,no.82,1,7,5
+French,DeepSeek-V4-Pro,no.82,2,7,5
+French,DeepSeek-V4-Pro,no.82,3,7,5
+French,DeepSeek-V4-Pro,no.83,1,6,5
+French,DeepSeek-V4-Pro,no.83,2,5,5
+French,DeepSeek-V4-Pro,no.83,3,6,5
+French,DeepSeek-V4-Pro,no.84,1,6,5
+French,DeepSeek-V4-Pro,no.84,2,6,5
+French,DeepSeek-V4-Pro,no.84,3,6,5

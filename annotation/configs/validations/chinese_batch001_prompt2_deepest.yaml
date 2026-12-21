@@ -1,0 +1,28 @@
+extends: annotation/configs/base.yaml
+language: chinese
+language_code: zho
+batch_id: batch001
+run_label: validation-prompt2-deepest
+paths:
+  raw_sources:
+  - data/raw/chinese_historical/collection
+  - data/raw/chinese_historical/non_collection
+  sample_info: data/samples/chinese/chinese_batch001_sampled_chapters.csv
+  output_dir: data/processed/validation/chinese
+  final_dir: data/final/validation/chinese
+  checkpoint_dir: data/interim/validation/chinese/checkpoints
+sampling:
+  n_sample_chapters: 1000
+  random_seed: 42
+  exclude_previous_batches: true
+chunking:
+  unit: character
+  size: 500
+  tolerance: 100
+prompts:
+  tom: annotation/prompts/tom_prompt_zhtext_en_deepest_v1.txt
+  tom_version: tom_prompt_zhtext_en_deepest_v1
+request:
+  extra_body:
+    thinking:
+      type: disabled

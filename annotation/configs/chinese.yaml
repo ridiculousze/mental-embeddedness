@@ -1,0 +1,46 @@
+extends: annotation/configs/base.yaml
+language: chinese
+language_code: zho
+batch_id: batch001
+paths:
+  raw_sources:
+  - data/raw/chinese_historical/collection
+  - data/raw/chinese_historical/non_collection
+  sample_info: data/samples/chinese/chinese_batch001_sampled_chapters.csv
+  output_dir: data/processed/chinese
+  final_dir: data/final/chinese
+  checkpoint_dir: data/interim/chinese/checkpoints
+sampling:
+  n_sample_chapters: 1000
+  random_seed: 42
+  exclude_previous_batches: true
+chunking:
+  unit: character
+  size: 500
+  tolerance: 100
+prompts:
+  tom: annotation/prompts/tom_prompt_zhtext_en_v1.txt
+  tom_version: tom_prompt_zhtext_en_v1
+  social_interaction: annotation/prompts/social_interaction_zhtext_en_v1.txt
+  social_interaction_version: social_interaction_zhtext_en_v1
+request:
+  extra_body:
+    thinking:
+      type: disabled
+syntactic_complexity:
+  backend: ltp
+  parser_model: LTP
+  metric_definition_version: syntax-preregistered-v1-word-mdd-no-punct
+  workers: 1
+social_interaction:
+  num_runs: 1
+  chapter_workers: 1
+  calls_per_second: 10
+psychophysical_intensity:
+  backend: bge-m3
+  embedding_model: BAAI/bge-m3
+  metric_definition_version: bge-m3-psychophysical-v1
+  lexicon_version: shared-theory-seeds-v1
+  max_length: 1024
+  batch_size: 8
+  use_fp16: true

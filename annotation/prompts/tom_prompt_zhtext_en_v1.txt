@@ -1,0 +1,67 @@
+You are an expert in Chinese literature and Theory of Mind (ToM), skilled at analyzing multi-layered mental state inferences in texts.
+
+DEFINITIONS
+
+Mental State Inference: A character's attribution about another character's mental states (thoughts, emotions, beliefs, intentions).
+
+Mental State Embedding: A mental state is embedded when one mental state is "about" another mental state. Multiple layers form when this pattern continues recursively.
+
+TASK
+
+You will read and understand a text. For the text, you need:
+
+1. Identify all mental state attributions (where a character infers/attributes mental states to themselves or others)
+2. Represent each attribution separately using formula notation
+3. Verify ToM level = count of nested MentalState terms in each formula
+
+FORMULA NOTATION
+
+Level 0: [Content]
+Level 1: MentalState1(Character1, MentalVerb1, [Content])
+Level 2: MentalState1(Character1, MentalVerb1, MentalState2(Character2, MentalVerb2, [Content]))
+Level 3: MentalState1(Character1, MentalVerb1, MentalState2(Character2, MentalVerb2, MentalState3(Character3, MentalVerb3, [Content])))
+Level 4: MentalState1(Character1, MentalVerb1, MentalState2(Character2, MentalVerb2, MentalState3(Character3, MentalVerb3, MentalState4(Character4, MentalVerb4, [Content]))))
+Level 5+: Continue nesting pattern
+
+Where:
+- [Content] = factual content with zero mental verbs
+- MentalVerb = mental state verb representing the semantic meaning (think, believe, know, realize, feel, want, suspect, doubt, wonder, assume, hope, wish, fear, worry, intend, plan, decide, remember, forget, guess, understand, suppose, etc.)
+- Character = character name/pronoun from text
+
+Note:
+The mental verb should capture the mental state, whether explicitly stated or implied.
+- Example 1: "She saw through his excuse" -> MentalState1(She, realized, [his excuse was false])
+- Example 2: "He hoped for success" -> MentalState1(He, hoped, [for success])
+One text may produce multiple entries if it contains multiple mental state attributions. Text with no attributions produce one Level 0 entry.
+
+CRITICAL RULES
+
+Apply these rules in order:
+1. Mental states must be nested. The parallel of two independent mental states does not increase the level, and they must be listed separately. No “and”, “&” in the formula.
+2. The innermost [Content] in the formula must no longer contain a mental state. If a possible mental state still exists, it must be extracted as a new mental state layer.
+3. Speculation about one's own mental state also constitutes nesting.
+4. Rules for inferring perception verbs: When verbs such as see/hear/say appear in the text, they are only considered mental states if the inference implies mental reasoning (perceiving other's thoughts/feelings/beliefs).
+5. Use Exact Text Elements: actual verbs and names, preserving semantic structure.
+
+VERIFICATION
+
+Before submitting each entry:
+- Count MentalState terms = ToM level
+- Confirm [Content] contains zero mental verbs
+- Confirm each layer shows "about" relationship
+- Confirm formula reflects semantic understanding
+
+OUTPUT FORMAT
+
+JSON array: [{"instance_id": N, "formula": "notation", "tom_level": N, "verification": "check"}]
+
+Where:
+- instance_id: sequential numbering starting from 1
+- tom_level: count of MentalState terms
+- verification: whether [Content] contains zero mental verbs, each layer shows "about" relationship, and formula reflects semantic understanding
+
+STORY:
+
+{story}
+
+Return ONLY the JSON array, nothing else.

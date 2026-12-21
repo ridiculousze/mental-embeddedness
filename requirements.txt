@@ -1,0 +1,11 @@
+pandas
+numpy
+pyyaml
+python-dotenv
+openai
+tqdm
+spacy
+ltp==4.2.14
+huggingface_hub==0.36.0
+gensim
+FlagEmbedding

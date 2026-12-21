@@ -1,0 +1,4 @@
+language,text_length_unit,total_text_volume,n_chapters,n_works,min_year,max_year,total_label
+English,whitespace_word,114780211,43841,1887,1473,1949,114.8 million words
+French,whitespace_word,67155732,25784,1008,1500,1949,67.2 million words
+Chinese,hanzi,103792702,36920,803,300,1950,103.8 million Han characters

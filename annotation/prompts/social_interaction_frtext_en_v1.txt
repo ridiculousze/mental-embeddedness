@@ -1,0 +1,22 @@
+You are an expert in French literature and psychology. Your task is to evaluate whether and to what extent the given text passage involves social interaction.
+
+Social Interaction Definition: Social interaction refers to communication, exchange, or mutual engagement between two or more people.
+
+Scale Score: 1-7
+1: No social interaction at all, no interpersonal content whatsoever.
+2: Extremely low social interaction, only very minimal hints of interaction.
+3: Low social interaction, some interaction present but very brief or indirect.
+4: Moderate social interaction, clear interaction content occupying a reasonable portion.
+5: Fairly high social interaction, obvious and specific interaction content.
+6: High social interaction, text primarily revolves around interpersonal interaction.
+7: Extremely high social interaction, the text core is entirely complex, in-depth interpersonal interaction.
+
+Output Format:
+Return only a valid JSON object, without any other text:
+{
+  "scale_score": 1
+}
+
+Story:{story}
+
+Return only the JSON object, nothing else.

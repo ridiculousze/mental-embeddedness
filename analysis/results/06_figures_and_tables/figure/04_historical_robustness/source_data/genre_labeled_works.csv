@@ -1,0 +1,17 @@
+work_id,title,author,year,n_chapters,raw_work_mean,adjusted_work_mean,language,genre,work_label
+english:A21703,[Le morte darthur],"Malory, Thomas, Sir, 15th cent.",1485,487,1.6837782340862424,1.8936583510718992,English,Action/event-driven,Le Morte Darthur
+english:pg521,The Life and Adventures of Robinson Crusoe,"Defoe, Daniel",1719,20,2.25,1.9140410635506557,English,Action/event-driven,Robinson Crusoe
+english:pg60,The Scarlet Pimpernel,"Orczy, Emmuska Orczy, Baroness",1905,31,2.129032258064516,2.131773126669326,English,Action/event-driven,"The Scarlet
+Pimpernel"
+english:pg940,The Last of the Mohicans; A narrative of 1757,"Cooper, James Fenimore",1826,33,2.393939393939394,2.221746750355249,English,Action/event-driven,"The Last of the
+Mohicans"
+french:bpt6k110567p,"Le bossu, ou Le petit parisien : grand roman de cape et d'épée / par Paul Féval","Féval, Paul",1877,31,2.4193548387096775,2.1213175602226726,French,Action/event-driven,Le Bossu
+french:bpt6k1526151f,Le premier[-tiers] volume de Lancelot du Lac .... Volume 1,Auteur inconnu,1533,165,1.787878787878788,1.852990195243141,French,Action/event-driven,Lancelot du Lac
+french:bpt6k6527499n,Un capitaine de quinze ans. Partie 2 / par Jules Verne,"Verne, Jules",1881,40,2.1,2.0485617183196685,French,Action/event-driven,"Un capitaine de
+quinze ans"
+chinese:三侠五义,三侠五义,NA,1879,120,2.066666666666667,1.9172920353929044,Chinese,Action/event-driven,"Seven Heroes and
+Five Gallants"
+chinese:搜神记,搜神记,NA,300,267,1.4119850187265919,1.6474210151445539,Chinese,Action/event-driven,"In Search of the
+Supernatural"
+chinese:水浒传,水浒传,NA,1524,121,2.1322314049586777,1.703712313593542,Chinese,Action/event-driven,Water Margin
+chinese:聊斋志异,聊斋志异,NA,1740,499,1.5791583166332663,1.7482428902643885,Chinese,Action/event-driven,Strange Tales

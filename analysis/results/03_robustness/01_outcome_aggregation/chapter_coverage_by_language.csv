@@ -1,0 +1,4 @@
+language,n_chapters,n_with_finite_chapter_max,n_with_finite_chapter_instance_mean,n_with_work_id,n_with_year,n_in_analysis_year_range,n_with_text_length,n_complete_chapter_instance_mean_model,n_works_complete_chapter_instance_mean_model
+chinese,36920,36920,36920,36920,36920,36920,36920,36920,803
+english,43841,43841,43841,43841,43841,43841,43841,43841,1887
+french,25784,25784,25784,25784,25784,25784,25784,25784,1008

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/mental-embeddedness/annotation-output.schema.json",
+  "title": "Mental embeddedness annotation response",
+  "description": "One model response: a non-empty array of recursive mental-state annotations.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["instance_id", "formula", "tom_level", "verification"],
+    "properties": {
+      "instance_id": {"type": "integer", "minimum": 1},
+      "formula": {"type": "string", "minLength": 1},
+      "tom_level": {"type": "integer", "minimum": 0},
+      "verification": {"type": "string", "minLength": 1}
+    }
+  }
+}
+

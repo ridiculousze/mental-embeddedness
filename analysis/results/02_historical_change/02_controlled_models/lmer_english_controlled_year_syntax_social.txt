@@ -1,0 +1,49 @@
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: scale(tom_level_chapter_max) ~ scale(year) + scale(text_length) +  
+    scale(mean_dependency_distance) + scale(max_tree_depth) +  
+    scale(avg_sentence_length) + scale(social_interaction_score_mean) +  
+    (1 | work_id)
+   Data: data
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ 111020.0  111098.2  -55501.0  111002.0     43832 
+
+Scaled residuals: 
+     Min       1Q   Median       3Q      Max 
+-17.7225  -0.6120  -0.1487   0.6359   9.9789 
+
+Random effects:
+ Groups   Name        Variance Std.Dev.
+ work_id  (Intercept) 0.06553  0.2560  
+ Residual             0.70806  0.8415  
+Number of obs: 43841, groups:  work_id, 1887
+
+Fixed effects:
+                                       Estimate Std. Error         df t value
+(Intercept)                           1.894e-02  8.292e-03  1.375e+03   2.284
+scale(year)                           2.024e-01  9.168e-03  1.710e+03  22.078
+scale(text_length)                    2.811e-01  4.930e-03  2.491e+04  57.020
+scale(mean_dependency_distance)       9.030e-02  8.656e-03  3.091e+04  10.432
+scale(max_tree_depth)                -1.013e-03  5.537e-03  4.051e+04  -0.183
+scale(avg_sentence_length)           -4.646e-02  8.667e-03  3.291e+04  -5.360
+scale(social_interaction_score_mean)  1.519e-01  4.843e-03  3.735e+04  31.372
+                                     Pr(>|t|)    
+(Intercept)                            0.0226 *  
+scale(year)                           < 2e-16 ***
+scale(text_length)                    < 2e-16 ***
+scale(mean_dependency_distance)       < 2e-16 ***
+scale(max_tree_depth)                  0.8549    
+scale(avg_sentence_length)           8.37e-08 ***
+scale(social_interaction_score_mean)  < 2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) scl(y) scl(_) scl(mn__) scl(mx__) scl(v__)
+scale(year) -0.118                                           
+scl(txt_ln) -0.123 -0.081                                    
+scl(mn_dp_) -0.023  0.165 -0.100                             
+scl(mx_tr_) -0.009 -0.088 -0.079 -0.073                      
+scl(vg_sn_) -0.005  0.133  0.033 -0.646    -0.272            
+scl(scl___)  0.003 -0.084 -0.113  0.058     0.016     0.021  

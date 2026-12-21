@@ -1,0 +1,30 @@
+Linear mixed model fit by REML. t-tests use Satterthwaite's method [
+lmerModLmerTest]
+Formula: scale(tom_level_chapter_max) ~ scale(year) + scale(text_length) +  
+    (1 | work_id)
+   Data: data
+
+REML criterion at convergence: 89746
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-5.6246 -0.5803 -0.1085  0.5589 16.4421 
+
+Random effects:
+ Groups   Name        Variance Std.Dev.
+ work_id  (Intercept) 0.1159   0.3404  
+ Residual             0.6433   0.8021  
+Number of obs: 36920, groups:  work_id, 803
+
+Fixed effects:
+                    Estimate Std. Error        df t value Pr(>|t|)    
+(Intercept)        1.547e-01  1.528e-02 6.271e+02   10.12   <2e-16 ***
+scale(year)        1.954e-01  1.694e-02 8.075e+02   11.54   <2e-16 ***
+scale(text_length) 2.158e-01  7.120e-03 4.153e+03   30.31   <2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) scl(y)
+scale(year) -0.163       
+scl(txt_ln) -0.123 -0.156

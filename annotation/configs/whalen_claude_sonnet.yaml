@@ -1,0 +1,33 @@
+extends: annotation/configs/base.yaml
+
+model:
+  provider: openai_compatible
+  name: claude-sonnet-4-6
+  api_key_env: ANTHROPIC_API_KEY
+  base_url: https://api.anthropic.com/v1/
+  temperature: 0
+  timeout: 180
+  sdk_max_retries: 0
+  max_workers: 10
+
+dataset:
+  name: whalen_2012
+  input_csv: data/whalen_benchmark.csv
+  text_column: english_text
+  stimulus_language: English
+
+outputs:
+  output_dir: data/processed/whalen
+  final_dir: data/final/whalen
+  checkpoint_dir: data/interim/whalen/checkpoints
+
+prompts:
+  tom: annotation/prompts/tom_prompt_en_v1.txt
+  tom_version: tom_prompt_en_v1
+
+request:
+  max_tokens: 8192
+
+whalen:
+  num_runs: 3
+  max_retries: 3

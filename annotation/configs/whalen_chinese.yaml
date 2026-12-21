@@ -1,0 +1,14 @@
+extends: annotation/configs/whalen.yaml
+
+dataset:
+  text_column: chinese_text
+  stimulus_language: Chinese
+
+outputs:
+  output_dir: data/processed/whalen/chinese
+  final_dir: data/final/whalen
+  checkpoint_dir: data/interim/whalen/chinese/checkpoints
+
+prompts:
+  tom: annotation/prompts/tom_prompt_zhtext_en_v1.txt
+  tom_version: tom_prompt_zhtext_en_v1

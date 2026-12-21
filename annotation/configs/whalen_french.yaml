@@ -1,0 +1,14 @@
+extends: annotation/configs/whalen.yaml
+
+dataset:
+  text_column: french_text
+  stimulus_language: French
+
+outputs:
+  output_dir: data/processed/whalen/french
+  final_dir: data/final/whalen
+  checkpoint_dir: data/interim/whalen/french/checkpoints
+
+prompts:
+  tom: annotation/prompts/tom_prompt_frtext_en_v1.txt
+  tom_version: tom_prompt_frtext_en_v1

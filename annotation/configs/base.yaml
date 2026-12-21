@@ -1,0 +1,23 @@
+project:
+  name: tom_llm_annotation_pipeline
+  prompt_language: english
+
+model:
+  provider: deepseek
+  name: deepseek-v4-pro
+  base_url: https://api.deepseek.com
+  api_key_env: DEEPSEEK_API_KEY
+  temperature: 0
+  max_workers: 20
+
+sampling:
+  n_sample_chapters: 1000
+  random_seed: 42
+  exclude_previous_batches: true
+
+outputs:
+  save_raw_response: true
+  checkpoint_every_n_items: 20
+
+reports:
+  batch_logs_dir: annotation/reports/batch_logs

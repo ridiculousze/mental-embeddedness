@@ -1,0 +1,8 @@
+evidence_block,comparison,n_items,n_runs,exact_agreement_percent,within_one_level_percent,spearman_rho,benchmark_icc_a1_95_ci,repeated_run_icc_a1_95_ci,cross_model_icc_a1_95_ci
+Model-family benchmark recovery,DeepSeek-V4-Pro,84,3,46.4,88.1,0.83,"0.85 [0.78, 0.90]","0.88 [0.84, 0.92]",NA
+Model-family benchmark recovery,GPT-4.1,84,3,50.8,80.2,0.83,"0.77 [0.62, 0.86]","0.91 [0.88, 0.94]",NA
+Model-family benchmark recovery,Claude Sonnet,84,3,65.5,91.7,0.91,"0.88 [0.79, 0.93]","0.95 [0.94, 0.97]",NA
+Cross-model agreement,Cross-model agreement,84,NA,NA,NA,NA,NA,NA,"0.86 [0.79, 0.90]"
+Translated-version benchmark recovery,English,84,3,46.4,88.1,0.83,"0.85 [0.78, 0.90]","0.88 [0.84, 0.92]",NA
+Translated-version benchmark recovery,French,84,3,48.8,86.5,0.83,"0.84 [0.76, 0.89]","0.90 [0.86, 0.93]",NA
+Translated-version benchmark recovery,Chinese,84,3,45.2,79.4,0.77,"0.74 [0.61, 0.83]","0.85 [0.80, 0.90]",NA

@@ -1,0 +1,5 @@
+language,sample,n_passages,year_min,year_max,n_before_1500,model_level_min,model_level_max
+Chinese,Level-stratified,60,790,1950,5,0,5
+Chinese,Period-stratified,120,300,1950,62,0,3
+English,Level-stratified,60,1580,1924,0,0,5
+French,Level-stratified,60,1510,1931,0,0,5

@@ -1,0 +1,4 @@
+language,optimizer_code,optimizer_message,min_hessian_eigenvalue,max_abs_gradient,max_abs_newton_step_in_se
+english,0,relative convergence (4),0.9752822114358499,0.12052230886183679,0.0030000831974504433
+french,0,relative convergence (4),0.3760622348559823,0.04128261934965849,0.011455964297846807
+chinese,0,relative convergence (4),0.6860015332350853,0.08832590538077056,0.015774580841234988

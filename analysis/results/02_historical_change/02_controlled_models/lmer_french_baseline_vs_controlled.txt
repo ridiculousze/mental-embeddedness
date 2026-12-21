@@ -1,0 +1,9 @@
+Data: data
+Models:
+baseline: scale(tom_level_chapter_max) ~ scale(year) + scale(text_length) + (1 | work_id)
+controlled: scale(tom_level_chapter_max) ~ scale(year) + scale(text_length) + scale(mean_dependency_distance) + scale(max_tree_depth) + scale(avg_sentence_length) + scale(social_interaction_score_mean) + (1 | work_id)
+           npar   AIC   BIC logLik -2*log(L)  Chisq Df Pr(>Chisq)    
+baseline      5 65804 65845 -32897     65794                         
+controlled    9 63978 64051 -31980     63960 1833.9  4  < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1

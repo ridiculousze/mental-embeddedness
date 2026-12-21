@@ -1,0 +1,6 @@
+Model,Predictor,Beta,SE,95% CI,t,P
+GDP per capita,GDP per capita,+0.117,0.015,0.088 to 0.145,7.93,<0.001
+Urbanization,Urbanization,+0.106,0.013,0.081 to 0.130,8.47,<0.001
+GDP + urbanization,Year,+0.065,0.014,0.039 to 0.092,4.80,<0.001
+GDP + urbanization,GDP per capita,+0.058,0.020,0.018 to 0.098,2.86,0.004
+GDP + urbanization,Urbanization,+0.071,0.017,0.037 to 0.105,4.07,<0.001

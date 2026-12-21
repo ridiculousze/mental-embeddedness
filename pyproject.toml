@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tom-llm-annotation"
+version = "0.1.0"
+description = "Theory of Mind annotation pipeline for multilingual historical texts."
+requires-python = ">=3.10"
+dependencies = [
+  "pandas",
+  "numpy",
+  "pyyaml",
+  "python-dotenv",
+  "openai",
+  "tqdm",
+  "spacy",
+  "gensim",
+]
+
+[project.optional-dependencies]
+bge = ["FlagEmbedding"]
+
+[tool.setuptools.packages.find]
+where = ["annotation/src"]

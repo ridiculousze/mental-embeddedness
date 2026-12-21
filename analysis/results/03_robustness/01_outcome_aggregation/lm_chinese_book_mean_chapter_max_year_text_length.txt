@@ -1,0 +1,21 @@
+
+Call:
+lm(formula = scale(book_mean_chapter_max) ~ scale(year) + scale(book_mean_text_length), 
+    data = data)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-4.6737 -0.3388  0.0557  0.4688  3.7633 
+
+Coefficients:
+                               Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                  -1.308e-15  3.022e-02   0.000        1    
+scale(year)                   2.923e-01  3.145e-02   9.293   <2e-16 ***
+scale(book_mean_text_length)  3.549e-01  3.145e-02  11.283   <2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 0.8564 on 800 degrees of freedom
+Multiple R-squared:  0.2684,	Adjusted R-squared:  0.2666 
+F-statistic: 146.8 on 2 and 800 DF,  p-value: < 2.2e-16
+

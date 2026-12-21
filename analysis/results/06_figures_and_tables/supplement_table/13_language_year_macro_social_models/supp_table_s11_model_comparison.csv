@@ -1,0 +1,5 @@
+Estimator,Model,Language-years,AIC,AIC improvement,BIC,BIC improvement,AR(1) phi
+GLS with AR(1),Baseline,872,1872.4,0.0,1905.8,0.0,0.244
+GLS with AR(1),GDP per capita,872,1806.0,66.4,1844.2,61.6,0.208
+GLS with AR(1),Urbanization,872,1810.1,62.3,1848.3,57.5,0.176
+GLS with AR(1),GDP + urbanization,872,1801.2,71.2,1844.1,61.7,0.187

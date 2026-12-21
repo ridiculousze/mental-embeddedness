@@ -1,0 +1,4 @@
+language,n_chunks,n_chapters,n_works,n_levels,min_depth,max_depth,min_year,max_year
+english,244864,43841,1887,8,0,8,1473,1949
+french,143480,25784,1008,9,0,10,1500,1949
+chinese,263469,36920,803,9,0,11,300,1950

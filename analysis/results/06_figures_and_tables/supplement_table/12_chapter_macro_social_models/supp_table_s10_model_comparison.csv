@@ -1,0 +1,5 @@
+Model,Added predictors,Chapters,Works,AIC,AIC improvement,BIC,BIC improvement
+Baseline,None,"95,213","3,410",243759.1,0.0,243825.3,0.0
+GDP per capita,GDP,"95,213","3,410",243698.8,60.3,243774.5,50.8
+Urbanization,Urbanization,"95,213","3,410",243690.5,68.6,243766.2,59.2
+GDP + urbanization,GDP + urbanization,"95,213","3,410",243684.3,74.8,243769.5,55.9

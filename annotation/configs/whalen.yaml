@@ -1,0 +1,29 @@
+extends: annotation/configs/base.yaml
+
+model:
+  timeout: 180
+  sdk_max_retries: 0
+
+dataset:
+  name: whalen_2012
+  input_csv: data/whalen_benchmark.csv
+  text_column: english_text
+  stimulus_language: English
+
+outputs:
+  output_dir: data/processed/whalen
+  final_dir: data/final/whalen
+  checkpoint_dir: data/interim/whalen/checkpoints
+
+prompts:
+  tom: annotation/prompts/tom_prompt_en_v1.txt
+  tom_version: tom_prompt_en_v1
+
+whalen:
+  num_runs: 3
+  max_retries: 3
+
+request:
+  extra_body:
+    thinking:
+      type: disabled

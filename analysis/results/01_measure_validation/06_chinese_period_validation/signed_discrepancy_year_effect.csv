@@ -1,0 +1,2 @@
+n_ratings,n_passages,beta,beta_ci_low,beta_ci_high,b_difference_levels_per_century,b_ci_low,b_ci_high,df,p_value,confidence_interval,p_adjustment,sign
+240,120,0.14338584108439154,1.3235977926839837e-4,0.2866393223895147,0.015876196131990337,1.4655350903268429e-5,0.03173773691307741,114.99999979482023,0.04979219808987192,"t Wald, Satterthwaite df",none; one Chinese test,human minus model; positive = model lower than human
