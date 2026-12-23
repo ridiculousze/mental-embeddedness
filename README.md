@@ -63,9 +63,8 @@ adjustments, and additional analyses are described in Supplementary Text S7.
 Model results are written under `analysis/results/`. Figure and table scripts
 are under `analysis/workflows/06_figures_and_tables/` and export the plotted
 source data. The [display index](analysis/results/06_figures_and_tables/display_index.csv)
-maps scripts and output files to Figures 1–5, Supplementary Figures S1–S9,
-and Supplementary Tables S1–S13. The Figure 1 script produces the scatter
-panel. The explanatory artwork was assembled manually.
+maps scripts and output files to Figures 2–5, Supplementary Figures S1–S9,
+and Supplementary Tables S1–S13. Figure 1 is a schematic overview.
 
 ## Data and measurement
 

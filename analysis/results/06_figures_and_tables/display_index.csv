@@ -1,5 +1,4 @@
 display_order,manuscript_slot,artifact_kind,title,entrypoint,result
-1,Figure 1,main_figure,Mental embeddedness and analysis pipeline,analysis/workflows/06_figures_and_tables/figure/01_build_figure_01_scatter_panel.R,analysis/results/06_figures_and_tables/figure/01_scatter_panel
 2,Figure 2,main_figure,Validation of mental-state level,analysis/workflows/06_figures_and_tables/figure/02_build_figure_02_validation.R,analysis/results/06_figures_and_tables/figure/02_validation
 3,Figure 3,main_figure,Historical trajectories and depth composition,analysis/workflows/06_figures_and_tables/figure/03_build_figure_03_historical_change.R,analysis/results/06_figures_and_tables/figure/03_historical_change
 4,Figure 4,main_figure,Textual robustness and narrative orientation,analysis/workflows/06_figures_and_tables/figure/04_build_figure_04_historical_robustness.R,analysis/results/06_figures_and_tables/figure/04_historical_robustness
